@@ -108,6 +108,11 @@ cd packs/Orrery
 
 Many themes take their mood from games, films, books, albums, anime and consoles. They are original designs, not affiliated with or endorsed by anyone. If something looks too close to your work, please open an issue.
 
+## Contributors
+
+- [d3isui](https://github.com/d3isui): creator, ideas and direction
+- Claude: design and code
+
 ## Licence
 
 Themes are [CC BY-SA 4.0](LICENSES/CC-BY-SA-4.0.txt), scripts are [MIT](LICENSES/MIT.txt), and each font keeps its own open licence. See [LICENSE](LICENSE) for which files are which.

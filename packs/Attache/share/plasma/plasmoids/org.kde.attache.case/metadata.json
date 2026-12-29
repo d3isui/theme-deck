@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Case"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "An open salesman's case: the time on a brass plaque, a condition monitor, and four items filling an inventory grid as far as processor, memory, graphics load and video memory.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.attache.case",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Case",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

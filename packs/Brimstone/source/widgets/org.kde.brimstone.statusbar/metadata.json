@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Statusbar"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "An old stone status bar under flickering firelight: fat red digits for processor, health and graphics, a core grid, a burning brazier and keycard slots.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.brimstone.statusbar",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Statusbar",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

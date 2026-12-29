@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="270" height="115" viewBox="0 0 270 115">
+<style type="text/css" id="current-color-scheme">
+.ColorScheme-Text { color:#ecdcc8; }
+.ColorScheme-Background { color:#1c1412; }
+.ColorScheme-Highlight { color:#961810; }
+.ColorScheme-ViewBackground { color:#120c0b; }
+.ColorScheme-NeutralText { color:#ffc83c; }
+.ColorScheme-NegativeText { color:#f0321e; }
+.ColorScheme-PositiveText { color:#8cc850; }
+.ColorScheme-LinkText { color:#faa050; }
+</style>
+<g id="topleft">
+<rect x="0" y="0" width="24" height="24" style="fill:#000000;fill-opacity:0;stroke:none"/>
+<path d="M0.000,2.000 C0.000,0.895 0.895,0.000 2.000,0.000 L24.000,0.000 L24.000,24.000 L0.000,24.000 Z" class="ColorScheme-Background" style="fill:currentColor;fill-opacity:0.970;stroke:none"/>
+<path d="M0.000,2.000 C0.000,0.895 0.895,0.000 2.000,0.000 L24.000,0.000 L24.000,24.000 L0.000,24.000 Z M1.400,2.000 C1.400,1.669 1.669,1.400 2.000,1.400 L24.000,1.400 L24.000,24.000 L1.400,24.000 Z" style="fill:#000000;fill-opacity:1.000;stroke:none;fill-rule:evenodd"/>
+<rect x="6.000" y="2.000" width="18.000" height="2.500" style="fill:#fa7814;fill-opacity:0.850;stroke:none"/>
+</g>
+<g id="top">
+<rect x="30" y="0" width="24" height="24" style="fill:#000000;fill-opacity:0;stroke:none"/>
+<rect x="30.000" y="0.000" width="24.000" height="24.000" class="ColorScheme-Background" style="fill:currentColor;fill-opacity:0.970;stroke:none"/>
+<rect x="30.000" y="0.000" width="24.000" height="1.400" style="fill:#000000;fill-opacity:1.000;stroke:none"/>
+<rect x="30.000" y="2.000" width="24.000" height="2.500" style="fill:#fa7814;fill-opacity:0.850;stroke:none"/>
+</g>
+<g id="topright">
+<rect x="60" y="0" width="24" height="24" style="fill:#000000;fill-opacity:0;stroke:none"/>
+<path d="M84.000,2.000 C84.000,0.895 83.105,0.000 82.000,0.000 L60.000,0.000 L60.000,24.000 L84.000,24.000 Z" class="ColorScheme-Background" style="fill:currentColor;fill-opacity:0.970;stroke:none"/>
+<path d="M84.000,2.000 C84.000,0.895 83.105,0.000 82.000,0.000 L60.000,0.000 L60.000,24.000 L84.000,24.000 Z M82.600,2.000 C82.600,1.669 82.331,1.400 82.000,1.400 L60.000,1.400 L60.000,24.000 L82.600,24.000 Z" style="fill:#000000;fill-opacity:1.000;stroke:none;fill-rule:evenodd"/>
+<rect x="60.000" y="2.000" width="18.000" height="2.500" style="fill:#fa7814;fill-opacity:0.850;stroke:none"/>
+</g>
+<g id="left">
+<rect x="90" y="0" width="24" height="24" style="fill:#000000;fill-opacity:0;stroke:none"/>
+<rect x="90.000" y="0.000" width="24.000" height="24.000" class="ColorScheme-Background" style="fill:currentColor;fill-opacity:0.970;stroke:none"/>
+<rect x="90.000" y="0.000" width="1.400" height="24.000" style="fill:#000000;fill-opacity:1.000;stroke:none"/>
+</g>
+<g id="center">
+<rect x="120" y="0" width="24" height="24" style="fill:#000000;fill-opacity:0;stroke:none"/>
+<rect x="120.000" y="0.000" width="24.000" height="24.000" class="ColorScheme-Background" style="fill:currentColor;fill-opacity:0.970;stroke:none"/>
+</g>
+<g id="right">
+<rect x="150" y="0" width="24" height="24" style="fill:#000000;fill-opacity:0;stroke:none"/>
+<rect x="150.000" y="0.000" width="24.000" height="24.000" class="ColorScheme-Background" style="fill:currentColor;fill-opacity:0.970;stroke:none"/>
+<rect x="172.600" y="0.000" width="1.400" height="24.000" style="fill:#000000;fill-opacity:1.000;stroke:none"/>
+</g>
+<g id="bottomleft">
+<rect x="180" y="0" width="24" height="24" style="fill:#000000;fill-opacity:0;stroke:none"/>
+<path d="M180.000,22.000 C180.000,23.105 180.895,24.000 182.000,24.000 L204.000,24.000 L204.000,0.000 L180.000,0.000 Z" class="ColorScheme-Background" style="fill:currentColor;fill-opacity:0.970;stroke:none"/>
+<path d="M180.000,22.000 C180.000,23.105 180.895,24.000 182.000,24.000 L204.000,24.000 L204.000,0.000 L180.000,0.000 Z M181.400,22.000 C181.400,22.331 181.669,22.600 182.000,22.600 L204.000,22.600 L204.000,0.000 L181.400,0.000 Z" style="fill:#000000;fill-opacity:1.000;stroke:none;fill-rule:evenodd"/>
+</g>
+<g id="bottom">
+<rect x="210" y="0" width="24" height="24" style="fill:#000000;fill-opacity:0;stroke:none"/>
+<rect x="210.000" y="0.000" width="24.000" height="24.000" class="ColorScheme-Background" style="fill:currentColor;fill-opacity:0.970;stroke:none"/>
+<rect x="210.000" y="22.600" width="24.000" height="1.400" style="fill:#000000;fill-opacity:1.000;stroke:none"/>
+</g>
+<g id="bottomright">
+<rect x="240" y="0" width="24" height="24" style="fill:#000000;fill-opacity:0;stroke:none"/>
+<path d="M264.000,22.000 C264.000,23.105 263.105,24.000 262.000,24.000 L240.000,24.000 L240.000,0.000 L264.000,0.000 Z" class="ColorScheme-Background" style="fill:currentColor;fill-opacity:0.970;stroke:none"/>
+<path d="M264.000,22.000 C264.000,23.105 263.105,24.000 262.000,24.000 L240.000,24.000 L240.000,0.000 L264.000,0.000 Z M262.600,22.000 C262.600,22.331 262.331,22.600 262.000,22.600 L240.000,22.600 L240.000,0.000 L262.600,0.000 Z" style="fill:#000000;fill-opacity:1.000;stroke:none;fill-rule:evenodd"/>
+</g>
+<rect id="hint-left-margin" x="0" y="30" width="22" height="1" style="fill:#ff00ff;fill-opacity:0;stroke:none"/>
+<rect id="hint-top-margin" x="28" y="30" width="1" height="22" style="fill:#ff00ff;fill-opacity:0;stroke:none"/>
+<rect id="hint-right-margin" x="35" y="30" width="22" height="1" style="fill:#ff00ff;fill-opacity:0;stroke:none"/>
+<rect id="hint-bottom-margin" x="63" y="30" width="1" height="22" style="fill:#ff00ff;fill-opacity:0;stroke:none"/>
+<g id="shadow-topleft">
+<rect x="0" y="58" width="18" height="18" style="fill:#000000;fill-opacity:0;stroke:none"/>
+<image x="0" y="58" width="18" height="18" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAASCAYAAABWzo5XAAAA00lEQVR4Xq2UCQrDMAwElV7pQf//j76wjMiaxbWKWyIQchxrvFJQlnvsY4d9MBGnP0GL5eX6VxBJcqwBZ0EOGK2nQCTSyyqmsm+K/GZA8qOt25kZkBKJcqDaT1gF0k06zDnWfWSvBKkXKoVk97M9S+FQkdRIvpQAuES0KHiq7ktziEBKAIKvWxSU9yUIoDcXNTiQ6+YCsv/yWas+d68I0C0iHhHxBFKNSNUjgCpNoPbz6KffIfp6KhGQGo4qIChK60vzQfRSKxjlfYDcRoPpI+Lq0t5MvgPuYRyarQAAAABJRU5ErkJggg=="/>
+</g>
+<g id="shadow-top">
+<rect x="24" y="58" width="8" height="18" style="fill:#000000;fill-opacity:0;stroke:none"/>
+<image x="24" y="58" width="8" height="18" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAASCAYAAABmQp92AAAAPElEQVR4XmPkYsAPmAjIM7AwMOBXRJQCkCKcACTJSkgBGyEF7IQUcBBSgDesQI7kxmcCI8VBTTAuBoMCALJfAIBTSteMAAAAAElFTkSuQmCC"/>
+</g>
+<g id="shadow-topright">
+<rect x="38" y="58" width="18" height="18" style="fill:#000000;fill-opacity:0;stroke:none"/>
+<image x="38" y="58" width="18" height="18" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAASCAYAAABWzo5XAAABBElEQVR4Xq2UWQ7CMAxEXfb1/vfgn4Oxo4c81SRpq34wkpWglMd4nNId4j9a/AcTsYroYR+D+n6WHIQEYFXNEiBKEAfU+0kBWZuTd+7H1lEB2lgbuABCvSKiy33tuBGgrYEEYGWiwARk9RwLAdoZSF98JghHFJ+RoM1UAXEnOXDIMiIeCQGEgAmgDHsBOlomPEzdzdHQRIEXrgCdEgQAF1MQOQFSwAj0GhHnBOKOVsmNIXA1KFpVKTe1/JPetUvCAO0TxLWgdGl5VtXAdKsRrvhVRAvKi2fYc6apFW5QDdKIlRXnagk3ALQWMAfRFoBb5uKQuhVB+sD9/4g8CFaAoTwEbPQFhi1dVJALcHEAAAAASUVORK5CYII="/>
+</g>
+<g id="shadow-left">
+<rect x="62" y="58" width="18" height="8" style="fill:#000000;fill-opacity:0;stroke:none"/>
+<image x="62" y="58" width="18" height="8" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAICAYAAAD0g6+qAAAARklEQVR4Xs3PywmAQBRD0aP4Q0XFgqeCKVreLKzgLeZCdklIht3PSNOEGQtWbAjbgRMXbjx4UaIhgil0VVQzr9WurjXSFn1VAwIyD5hsjwAAAABJRU5ErkJggg=="/>
+</g>
+<g id="shadow-center">
+<rect x="86" y="58" width="8" height="8" style="fill:#000000;fill-opacity:0;stroke:none"/>
+<image x="86" y="58" width="8" height="8" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAHElEQVR4XmPkYsAPmAjI00MBCwMDQw8+d1DuSABISACoahA7egAAAABJRU5ErkJggg=="/>
+</g>
+<g id="shadow-right">
+<rect x="100" y="58" width="18" height="8" style="fill:#000000;fill-opacity:0;stroke:none"/>
+<image x="100" y="58" width="18" height="8" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAAICAYAAAD0g6+qAAAAR0lEQVR4Xq3PTQpAABRF4Y+hZRtbqxDylyRiAe+dutPTuUXlo0aLDj0GjJgwY8GKDTsOnO+UvydGuqiJ9TzXwpKb9Gth0oouPKcPMlYBj8sAAAAASUVORK5CYII="/>
+</g>
+<g id="shadow-bottomleft">
+<rect x="124" y="58" width="18" height="18" style="fill:#000000;fill-opacity:0;stroke:none"/>
+<image x="124" y="58" width="18" height="18" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAASCAYAAABWzo5XAAABC0lEQVR4XpWUiU7DMBQEJ0ALAsTx/9+JxA0aKxu9unahK1lOney8y+pyy6YLaOsK2AF74Bq4AfzsDrgHHoBH4Al4Xs+bcaQfOFrf0NYX8Al8AO/r7xY90qzqHqDmHvAKvKyefQUFotnI2WeQyxViZrse1MMqxHIsRU9a4vs3z/rSUkr64S7A6EIyEOW7lo3vZ6UJNFqMGnxe1nISYMtwBvJDTcLcs1J6QPrN9gg06tEIYoBABC2zZhtRCbFHowDpXQs0AlWTkZWmOgjPW0kpewaqF1NTP00BB/37CyQgk6qwZJL7dBIU5YYLDDhT3QZxKqOqZNNfhWT7b1DNrpabyZ4NqsCD59n/0dn6BS+fdCfOx/vBAAAAAElFTkSuQmCC"/>
+</g>
+<g id="shadow-bottom">
+<rect x="148" y="58" width="8" height="18" style="fill:#000000;fill-opacity:0;stroke:none"/>
+<image x="148" y="58" width="8" height="18" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAASCAYAAABmQp92AAAAS0lEQVR4XmPkYmDoYcADmPBJggALAwPDN3yKQAreEVLwgZCCj4QUfCKk4AshBV8JKSDozR+ETPhJSMEvQgp+E1Lwh5CCfxQpIJgeAA9HD0xR2ciuAAAAAElFTkSuQmCC"/>
+</g>
+<g id="shadow-bottomright">
+<rect x="162" y="58" width="18" height="18" style="fill:#000000;fill-opacity:0;stroke:none"/>
+<image x="162" y="58" width="18" height="18" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAASCAYAAABWzo5XAAABCUlEQVR4XqWU7W7CMBAEp4hffXbelVK1UPqtSb3R1XFQJFayLAdnbr3n8PAIB/70ChyBJ+AEPAMv7fkZeAOuwDvwAXwC322wa5CvboPrbPqBxVho3ypaRUdWrRUFOipMua7zBPI4WhWSI4xgOhSQObBJgszE8/qysEvJwueOOBtCAjJYN+pKmIHmiK4DS2YVNrvSkd3xR18ILEDXjjga5TU7ssWC3JTqyag6GnVyVrqmxVQNLHdlc0Z2Ku2tsDjM3Gf0Tzoy2IByxMy1WzWf4YW0S/XCpXLNZLXtkY4MNG3sL12/XpUgQ811H31XeXZTguxKVL+hTYB6NO3HUQ/cLB0FdJfyf3S3fgGzWcLQ2Mn2aAAAAABJRU5ErkJggg=="/>
+</g>
+<rect id="shadow-hint-left-margin" x="0" y="82" width="16" height="1" style="fill:#ff00ff;fill-opacity:0;stroke:none"/>
+<rect id="shadow-hint-top-margin" x="22" y="82" width="1" height="11" style="fill:#ff00ff;fill-opacity:0;stroke:none"/>
+<rect id="shadow-hint-right-margin" x="29" y="82" width="16" height="1" style="fill:#ff00ff;fill-opacity:0;stroke:none"/>
+<rect id="shadow-hint-bottom-margin" x="51" y="82" width="1" height="21" style="fill:#ff00ff;fill-opacity:0;stroke:none"/>
+</svg>

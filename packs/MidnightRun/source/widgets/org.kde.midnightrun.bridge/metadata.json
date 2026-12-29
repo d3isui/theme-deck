@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{ "Name": "Midnight Run" }],
+    "Category": "System Information",
+    "Description": "Bridge console: radar of your CPU cores, reactor, shields and hull temperature",
+    "Icon": "utilities-system-monitor",
+    "Id": "org.kde.midnightrun.bridge",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Bridge Console",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

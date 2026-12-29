@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{ "Name": "Ring" }],
+    "Category": "System Information",
+    "Description": "A ring of readings that turns by itself: processor, memory, graphics, video memory, disk, heat, uptime and the time",
+    "Icon": "view-refresh",
+    "Id": "org.kde.canopy.ring",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Ring",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Natura Morta"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "Four vessels filled to the level of your processor, memory, disk and swap",
+    "Icon": "applications-graphics",
+    "Id": "org.kde.stilllife.vessels",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Natura Morta",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

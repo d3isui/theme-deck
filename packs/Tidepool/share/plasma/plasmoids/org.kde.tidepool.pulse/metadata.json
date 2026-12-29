@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Pulse"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A btop-style panel: boxed processor, memory, disk and network readouts with titles set into their borders",
+    "Icon": "utilities-system-monitor",
+    "Id": "org.kde.tidepool.pulse",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Pulse",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Conky Clock"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A big grey clock and a few lines of system status, conky-style",
+    "Icon": "clock",
+    "Id": "org.kde.lime.conky",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Conky Clock",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

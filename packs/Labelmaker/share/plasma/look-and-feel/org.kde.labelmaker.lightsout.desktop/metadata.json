@@ -1,0 +1,16 @@
+{
+  "KPackageStructure": "Plasma/LookAndFeel",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Labelmaker Lightsout"
+      }
+    ],
+    "Description": "Embossed label tape in black, orange and purple, with ruler ticks.",
+    "Id": "org.kde.labelmaker.lightsout.desktop",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Labelmaker Lightsout",
+    "Version": "1.0"
+  },
+  "X-Plasma-APIVersion": "2"
+}

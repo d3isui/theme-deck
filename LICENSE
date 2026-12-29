@@ -1,0 +1,11 @@
+Theme Deck is licensed in three parts.
+
+1. The themes: everything in packs/ and previews/, except the scripts and fonts
+   covered below. Creative Commons Attribution-ShareAlike 4.0 International
+   (LICENSES/CC-BY-SA-4.0.txt).
+
+2. The scripts and the picker: `themes`, `install-deck.sh`, gui/, kit/, the .sh
+   files and layout*.js in packs/*, and packs/*/source/*.py. MIT (LICENSES/MIT.txt).
+
+3. The fonts: packs/*/fonts/ and fontlib/files/. Each keeps its own licence, the
+   SIL Open Font License 1.1 or Apache 2.0, in a file beside it.

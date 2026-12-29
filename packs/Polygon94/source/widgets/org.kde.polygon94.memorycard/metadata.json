@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{ "Name": "Polygon 94" }],
+    "Category": "System Information",
+    "Description": "RAM and disk as 15-block memory cards, uptime as play time",
+    "Icon": "media-flash",
+    "Id": "org.kde.polygon94.memorycard",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Memory Card",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

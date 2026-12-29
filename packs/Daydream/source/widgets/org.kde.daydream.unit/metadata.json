@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Unit"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A little memory unit: a pixel LCD with the clock, four pixel bars and a tiny resident who blinks.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.daydream.unit",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Unit",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

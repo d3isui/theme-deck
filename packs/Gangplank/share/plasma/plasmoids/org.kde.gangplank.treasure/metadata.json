@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{ "Name": "Treasure" }],
+    "Category": "System Information",
+    "Description": "The ship's manifest: coin stacks for the processor, barrels in the hold for memory, cannon heat for the graphics card and powder kegs for its memory",
+    "Icon": "folder-favorites",
+    "Id": "org.kde.gangplank.treasure",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Treasure",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

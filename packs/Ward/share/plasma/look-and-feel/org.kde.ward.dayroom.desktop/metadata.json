@@ -1,0 +1,16 @@
+{
+  "KPackageStructure": "Plasma/LookAndFeel",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Ward Dayroom"
+      }
+    ],
+    "Description": "A 1960s state hospital ward: institutional green, a nurses' station and a schedule on a clipboard.",
+    "Id": "org.kde.ward.dayroom.desktop",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Ward Dayroom",
+    "Version": "1.0"
+  },
+  "X-Plasma-APIVersion": "2"
+}

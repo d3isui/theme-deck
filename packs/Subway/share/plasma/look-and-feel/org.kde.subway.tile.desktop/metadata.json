@@ -1,0 +1,16 @@
+{
+  "KPackageStructure": "Plasma/LookAndFeel",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Subway Tile"
+      }
+    ],
+    "Description": "Subway tile, station signs and route bullets.",
+    "Id": "org.kde.subway.tile.desktop",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Subway Tile",
+    "Version": "1.0"
+  },
+  "X-Plasma-APIVersion": "2"
+}

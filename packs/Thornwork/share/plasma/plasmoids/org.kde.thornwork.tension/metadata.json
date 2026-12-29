@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{ "Name": "Tension" }],
+    "Category": "System Information",
+    "Description": "A gothic anime fighter HUD: processor and memory lifebars, the clock in a spiked medallion, graphics tension gauges.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.thornwork.tension",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Tension",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

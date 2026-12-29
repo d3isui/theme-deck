@@ -1,0 +1,18 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Refract Prism"
+            }
+        ],
+        "Category": "System Information",
+        "Description": "A total eclipse with a heartbeat corona, ringed by six coloured rings, one for each reading.",
+        "Icon": "view-statistics",
+        "Id": "org.kde.refract.prism",
+        "License": "CC-BY-SA-4.0",
+        "Name": "Refract Eclipse",
+        "Version": "1.0"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Bassbreak Ampstack"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A grainy stage and an amp stack with a VU meter for each reading.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.bassbreak.ampstack",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Bassbreak Ampstack",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

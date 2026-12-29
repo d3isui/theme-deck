@@ -1,0 +1,16 @@
+{
+  "KPackageStructure": "Plasma/LookAndFeel",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Cutout Gouache"
+      }
+    ],
+    "Description": "Shapes cut from painted paper.",
+    "Id": "org.kde.cutout.gouache.desktop",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Cutout Gouache",
+    "Version": "1.0"
+  },
+  "X-Plasma-APIVersion": "2"
+}

@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{ "Name": "Broadcast" }],
+    "Category": "System Information",
+    "Description": "An emergency broadcast in manga ink: orange scanlines and repeating katakana behind a huge red brush character, the time dripping ink, and readings as black ink bars",
+    "Icon": "dialog-warning",
+    "Id": "org.kde.redline.broadcast",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Broadcast",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

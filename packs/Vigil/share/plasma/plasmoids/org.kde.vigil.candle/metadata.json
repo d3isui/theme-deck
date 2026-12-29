@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{ "Name": "Candle" }],
+    "Category": "System Information",
+    "Description": "A votive candle: the flame burns with processor load, the wax is your free memory, the halo blazes with the graphics card",
+    "Icon": "flame",
+    "Id": "org.kde.vigil.candle",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Candle",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{ "Name": "Answering Machine" }],
+    "Category": "System Information",
+    "Description": "An old answering machine: tape reels spin with the processor, the light blinks when something runs hot, and each reading is a message waiting on the tape",
+    "Icon": "call-incoming",
+    "Id": "org.kde.payphone.machine",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Answering Machine",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

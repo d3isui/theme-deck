@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Overseen Wallscreen"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A screen in the wall with a watching eye and production figures for each meter.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.overseen.wallscreen",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Overseen Wallscreen",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

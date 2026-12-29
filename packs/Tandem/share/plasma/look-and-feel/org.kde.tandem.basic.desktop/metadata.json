@@ -1,0 +1,16 @@
+{
+  "KPackageStructure": "Plasma/LookAndFeel",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Tandem Basic"
+      }
+    ],
+    "Description": "The two-screen console: glossy black or white, pinstripes and a bright cyan.",
+    "Id": "org.kde.tandem.basic.desktop",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Tandem Basic",
+    "Version": "1.0"
+  },
+  "X-Plasma-APIVersion": "2"
+}

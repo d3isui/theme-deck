@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Combo"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A concrete bowl where a skater carves and pops airs, with a combo string, points, a special meter that catches fire and stickers on the coping.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.kickflip.combo",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Combo",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

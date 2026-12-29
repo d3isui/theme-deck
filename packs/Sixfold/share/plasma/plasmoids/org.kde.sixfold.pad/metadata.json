@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Pad"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "Six domed buttons, each ringed by a reading: processor, memory, graphics, video memory, disk and swap.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.sixfold.pad",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Pad",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

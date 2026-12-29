@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Cover"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A worn pulp paperback: the time in a fat red title box, a briefcase glowing gold with the processor, a price sticker for the load and a blurb of readings.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.dimenovel.cover",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Cover",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

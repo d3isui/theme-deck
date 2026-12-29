@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Sign"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A test-room door sign: the time as the room number, a progress rule for the processor, pictograms for memory and two linked openings.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.testbed.sign",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Sign",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

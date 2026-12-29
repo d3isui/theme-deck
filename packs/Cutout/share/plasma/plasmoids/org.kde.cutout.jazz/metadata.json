@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Jazz"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "The time and your system as shapes cut from painted paper",
+    "Icon": "applications-graphics",
+    "Id": "org.kde.cutout.jazz",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Jazz",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

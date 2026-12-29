@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Candles"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A quiet sheet of typewritten paper with the time and readings, and a row of memorial candles burning softly below.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.remembrance.candles",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Candles",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

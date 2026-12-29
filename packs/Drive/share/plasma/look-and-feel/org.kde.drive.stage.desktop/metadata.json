@@ -1,0 +1,16 @@
+{
+  "KPackageStructure": "Plasma/LookAndFeel",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Drive Stage"
+      }
+    ],
+    "Description": "A modern fighter HUD: thin split lifebars, a magenta timer, drive segments and glitching chrome.",
+    "Id": "org.kde.drive.stage.desktop",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Drive Stage",
+    "Version": "1.0"
+  },
+  "X-Plasma-APIVersion": "2"
+}

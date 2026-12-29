@@ -1,0 +1,16 @@
+{
+  "KPackageStructure": "Plasma/LookAndFeel",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Ward Lightsout"
+      }
+    ],
+    "Description": "A 1960s state hospital ward: institutional green, a nurses' station and a schedule on a clipboard.",
+    "Id": "org.kde.ward.lightsout.desktop",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Ward Lightsout",
+    "Version": "1.0"
+  },
+  "X-Plasma-APIVersion": "2"
+}

@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Routine Kitchen"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A still, symmetrical kitchen with a wall clock, a task list and a bowl of potatoes.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.routine.kitchen",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Routine Kitchen",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

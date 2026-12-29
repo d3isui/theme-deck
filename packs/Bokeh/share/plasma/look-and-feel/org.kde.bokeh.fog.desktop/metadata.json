@@ -1,0 +1,16 @@
+{
+  "KPackageStructure": "Plasma/LookAndFeel",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Bokeh Fog"
+      }
+    ],
+    "Description": "Slate panels with thick grey frames over city lights.",
+    "Id": "org.kde.bokeh.fog.desktop",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Bokeh Fog",
+    "Version": "1.0"
+  },
+  "X-Plasma-APIVersion": "2"
+}

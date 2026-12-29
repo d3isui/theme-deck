@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{ "Name": "Light Rig" }],
+    "Category": "System Information",
+    "Description": "A pyramid light rig over a wireframe floor: the rig lights up with processor load, the floor with memory",
+    "Icon": "preferences-desktop-display",
+    "Id": "org.kde.pyramid.lightrig",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Light Rig",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

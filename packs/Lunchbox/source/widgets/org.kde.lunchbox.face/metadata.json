@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Face"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A controller face: the big button for processor, the small one for memory and two kidney buttons for graphics and video memory, while a little cube rolls by.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.lunchbox.face",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Face",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

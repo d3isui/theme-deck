@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{ "Name": "Now" }],
+    "Category": "Date and Time",
+    "Description": "The time printed big and slightly off-register, the day, and how much of it is left",
+    "Icon": "preferences-system-time",
+    "Id": "org.kde.doubletake.now",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Now",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

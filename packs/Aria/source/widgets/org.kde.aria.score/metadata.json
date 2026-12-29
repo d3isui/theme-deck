@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Score"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "An opera house from the stalls: gilt boxes, velvet swags and a chandelier over the time, and a sheet of music whose five notes sit as high as your readings.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.aria.score",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Score",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

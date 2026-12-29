@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{ "Name": "Star Menu" }],
+    "Category": "System Information",
+    "Description": "A ribbon banner with the time over eight star badges: processor, memory, graphics, video memory, disk, heat, uptime and load",
+    "Icon": "starred",
+    "Id": "org.kde.puffstar.menu",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Star Menu",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

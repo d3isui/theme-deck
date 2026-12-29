@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{ "Name": "Experiment" }],
+    "Category": "System Information",
+    "Description": "A secret lab console: the time glowing on a round-bezel monitor and a rack of bubbling test tubes for the processor, memory, graphics and video memory",
+    "Icon": "applications-science",
+    "Id": "org.kde.labcoat.experiment",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Experiment",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

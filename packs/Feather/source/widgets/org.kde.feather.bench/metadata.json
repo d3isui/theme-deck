@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Bench"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A park bench under a blue sky with a drifting white feather, a box of chocolates eaten as fast as the processor works and a bus-stop clock.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.feather.bench",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Bench",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

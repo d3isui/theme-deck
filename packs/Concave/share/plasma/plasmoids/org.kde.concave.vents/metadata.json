@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Vents"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A ribbed slate console top: four banks of vents fill purple to processor, memory, graphics load and video memory.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.concave.vents",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Vents",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

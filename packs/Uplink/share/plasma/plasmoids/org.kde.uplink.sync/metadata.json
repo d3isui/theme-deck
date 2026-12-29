@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{ "Name": "Sync" }],
+    "Category": "System Information",
+    "Description": "A hologram console: a ring of light that fills with the processor and glowing data towers for memory, the graphics card, video memory and disk, under a sweeping scan line",
+    "Icon": "network-connect",
+    "Id": "org.kde.uplink.sync",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Sync",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

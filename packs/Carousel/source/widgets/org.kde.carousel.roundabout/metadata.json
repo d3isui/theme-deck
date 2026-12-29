@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Carousel Roundabout"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A carousel in the rain with four horses riding up their poles to each reading.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.carousel.roundabout",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Carousel Roundabout",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

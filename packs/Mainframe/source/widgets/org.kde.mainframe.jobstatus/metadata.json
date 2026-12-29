@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Job Status"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A fixed-width system report, printed in green-bar rows, with a blinking READY prompt",
+    "Icon": "utilities-terminal",
+    "Id": "org.kde.mainframe.jobstatus",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Job Status",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

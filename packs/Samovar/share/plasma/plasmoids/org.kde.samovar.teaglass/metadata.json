@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Samovar Teaglass"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A brass samovar and four glasses of tea poured to each reading.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.samovar.teaglass",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Samovar Teaglass",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

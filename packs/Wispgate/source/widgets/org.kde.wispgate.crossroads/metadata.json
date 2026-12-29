@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Wispgate Crossroads"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A shrine gate to the other side with four spirit wisps rising with each reading.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.wispgate.crossroads",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Wispgate Crossroads",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

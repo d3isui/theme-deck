@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{ "Name": "Round" }],
+    "Category": "System Information",
+    "Description": "A 2D arcade fighter HUD: processor and memory lifebars, the clock as the round timer, graphics super meters.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.parry.round",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Round",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

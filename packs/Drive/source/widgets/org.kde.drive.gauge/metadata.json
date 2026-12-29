@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{ "Name": "Drive Gauge" }],
+    "Category": "System Information",
+    "Description": "A modern fighter HUD: processor and memory lifebars, the clock as a magenta timer, graphics drive gauges.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.drive.gauge",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Drive Gauge",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Upriver River"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A jungle river at dusk with helicopters, smoke and a boat's instrument plate.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.upriver.river",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Upriver River",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

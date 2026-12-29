@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Fetch Card"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A system fetch as a card: chips for your system, a row per fact, and the palette",
+    "Icon": "hwinfo",
+    "Id": "org.kde.sorbet.fetch",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Fetch Card",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

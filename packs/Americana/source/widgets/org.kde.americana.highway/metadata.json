@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Highway"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A green highway sign for your system, with an uptime odometer",
+    "Icon": "applications-internet",
+    "Id": "org.kde.americana.highway",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Highway",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

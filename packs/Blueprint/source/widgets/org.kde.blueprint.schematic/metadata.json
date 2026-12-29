@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Schematic"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "Your machine as a drafted parts diagram, with dimension-line gauges and a title block",
+    "Icon": "applications-engineering",
+    "Id": "org.kde.blueprint.schematic",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Schematic",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

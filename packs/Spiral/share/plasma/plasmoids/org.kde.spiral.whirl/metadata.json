@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Whirl"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A flat orange-red poster with a turning hypnotic spiral, a tumbling silhouette and four rings for your readings.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.spiral.whirl",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Whirl",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

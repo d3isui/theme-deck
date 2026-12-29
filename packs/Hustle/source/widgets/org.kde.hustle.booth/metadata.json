@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{ "Name": "Booth" }],
+    "Category": "System Information",
+    "Description": "A summer hustle stand with price-tag gauges for processor, memory, graphics and video memory.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.hustle.booth",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Booth",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

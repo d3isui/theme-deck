@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Globe"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A black-and-white front page with the time as the banner headline, readings as sub-headlines, and a snow globe whose snow swirls with the processor.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.snowglobe.globe",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Globe",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Rainbanner Village"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A village in the rain with four cloth banners inked to each reading.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.rainbanner.village",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Rainbanner Village",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Mercy Corridor"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A long green corridor of lamps lit to each reading, a rolling spool and rising lights.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.mercy.corridor",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Mercy Corridor",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

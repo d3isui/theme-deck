@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{ "Name": "Grin" }],
+    "Category": "System Information",
+    "Description": "A face in the night sky over the city: its eyes burn brighter with the processor and graphics card, and its grin widens as memory fills",
+    "Icon": "face-smile-big",
+    "Id": "org.kde.cheshire.grin",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Grin",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

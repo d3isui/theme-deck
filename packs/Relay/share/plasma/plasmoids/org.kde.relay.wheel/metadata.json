@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Wheel"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A conversation wheel: six options filling with processor, memory, graphics, video memory, disk and load around the time.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.relay.wheel",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Wheel",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

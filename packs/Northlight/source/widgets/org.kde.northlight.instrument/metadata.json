@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Northlight Instrument"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A brass instrument ringed with symbols under aurora curtains, its needles on the system's meters.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.northlight.instrument",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Northlight Instrument",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

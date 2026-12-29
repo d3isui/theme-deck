@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{ "Name": "Curls" }],
+    "Category": "System Information",
+    "Description": "Readings that coil like wild tendrils: each curl winds tighter as its reading climbs, over a fishnet backdrop with a lime glint for anything running hot",
+    "Icon": "draw-spiral",
+    "Id": "org.kde.tendril.curls",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Curls",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

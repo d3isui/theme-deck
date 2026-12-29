@@ -1,0 +1,16 @@
+{
+  "KPackageStructure": "Plasma/LookAndFeel",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Quadrant Elite"
+      }
+    ],
+    "Description": "The white console with the ring of light, and its bright green menu.",
+    "Id": "org.kde.quadrant.elite.desktop",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Quadrant Elite",
+    "Version": "1.0"
+  },
+  "X-Plasma-APIVersion": "2"
+}

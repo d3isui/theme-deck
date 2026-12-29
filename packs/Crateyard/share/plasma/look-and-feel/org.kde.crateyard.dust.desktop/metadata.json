@@ -1,0 +1,16 @@
+{
+  "KPackageStructure": "Plasma/LookAndFeel",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Crateyard Dust"
+      }
+    ],
+    "Description": "A round-based team shooter on a sun-baked desert map: sandstone, crates, bomb sites and a round timer.",
+    "Id": "org.kde.crateyard.dust.desktop",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Crateyard Dust",
+    "Version": "1.0"
+  },
+  "X-Plasma-APIVersion": "2"
+}

@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Ward Station"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A nurses' station with a wall clock, paper cups per core and a clipboard chart.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.ward.station",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Ward Station",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

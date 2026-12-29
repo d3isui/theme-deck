@@ -1,0 +1,16 @@
+{
+  "KPackageStructure": "Plasma/LookAndFeel",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Fogbound Static"
+      }
+    ],
+    "Description": "Yellow fog, black, colour bars and houndstooth.",
+    "Id": "org.kde.fogbound.static.desktop",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Fogbound Static",
+    "Version": "1.0"
+  },
+  "X-Plasma-APIVersion": "2"
+}

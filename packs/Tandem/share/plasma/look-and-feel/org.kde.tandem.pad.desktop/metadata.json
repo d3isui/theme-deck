@@ -1,0 +1,16 @@
+{
+  "KPackageStructure": "Plasma/LookAndFeel",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Tandem Pad"
+      }
+    ],
+    "Description": "The two-screen console: glossy black or white, pinstripes and a bright cyan.",
+    "Id": "org.kde.tandem.pad.desktop",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Tandem Pad",
+    "Version": "1.0"
+  },
+  "X-Plasma-APIVersion": "2"
+}

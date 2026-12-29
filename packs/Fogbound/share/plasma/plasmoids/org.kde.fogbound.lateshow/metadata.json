@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{ "Name": "Late Show" }],
+    "Category": "System Information",
+    "Description": "An old TV that tunes itself: static thickens with processor load, the weather report is your machine, graphics included",
+    "Icon": "video-television",
+    "Id": "org.kde.fogbound.lateshow",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Late Show",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

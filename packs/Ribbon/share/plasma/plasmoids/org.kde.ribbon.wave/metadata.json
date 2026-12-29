@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Wave"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A flowing ribbon over a bar of four categories: processor, memory, graphics and video memory, with the date and time in the corner.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.ribbon.wave",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Wave",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

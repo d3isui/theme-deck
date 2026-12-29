@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Towers"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "Four glass towers rise from a dark grid as tall as processor, memory, graphics load and video memory, while motes drift up.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.monolith.towers",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Towers",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

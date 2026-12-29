@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{ "Name": "Trio" }],
+    "Category": "System Information",
+    "Description": "Three glowing streaks shooting up through a burst of hearts: pink for the processor, blue for memory and green for the graphics card, with stars for the rest",
+    "Icon": "emblem-favorite",
+    "Id": "org.kde.heartburst.trio",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Trio",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

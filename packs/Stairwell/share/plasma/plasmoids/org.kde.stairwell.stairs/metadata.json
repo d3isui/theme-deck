@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{ "Name": "Stairs" }],
+    "Category": "System Information",
+    "Description": "A staircase from the lawn down to the basement: the time on the lawn, then processor, memory, graphics and video memory a step lower each",
+    "Icon": "go-down",
+    "Id": "org.kde.stairwell.stairs",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Stairs",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

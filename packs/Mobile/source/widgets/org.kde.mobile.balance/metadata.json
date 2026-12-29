@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Balance"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A hanging mobile weighed by your processor, memory and disk, with a museum label",
+    "Icon": "applications-graphics",
+    "Id": "org.kde.mobile.balance",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Balance",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

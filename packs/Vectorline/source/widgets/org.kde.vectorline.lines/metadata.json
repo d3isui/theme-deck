@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{ "Name": "Linework" }],
+    "Category": "System Information",
+    "Description": "Everything in hairline neon: the time in white stencil numerals between slanted rules, and outlined gauges for the processor, memory, graphics and video memory",
+    "Icon": "draw-line",
+    "Id": "org.kde.vectorline.lines",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Linework",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Strings"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A black poster: a hand working a puppet control whose five strings lift weights as high as your readings, a red rose and an orange.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.marionette.strings",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Strings",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

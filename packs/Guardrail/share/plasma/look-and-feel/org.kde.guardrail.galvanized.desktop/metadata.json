@@ -1,0 +1,16 @@
+{
+  "KPackageStructure": "Plasma/LookAndFeel",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Guardrail Galvanized"
+      }
+    ],
+    "Description": "Galvanized steel, hazard stripes, road-sign type.",
+    "Id": "org.kde.guardrail.galvanized.desktop",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Guardrail Galvanized",
+    "Version": "1.0"
+  },
+  "X-Plasma-APIVersion": "2"
+}

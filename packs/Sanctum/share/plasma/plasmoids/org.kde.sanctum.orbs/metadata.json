@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Orbs"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A carved stone panel with a red life orb and a blue mana orb, the time in a gold serif, an experience bar and a belt of potion slots.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.sanctum.orbs",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Orbs",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{ "Name": "Decks" }],
+    "Category": "System Information",
+    "Description": "A DJ controller: the left platter spins with the processor, the right with the graphics card, the pads light up with memory",
+    "Icon": "audio-headphones",
+    "Id": "org.kde.scenecore.decks",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Decks",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

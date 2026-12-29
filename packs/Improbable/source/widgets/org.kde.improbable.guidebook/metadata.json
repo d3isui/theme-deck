@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Improbable Guidebook"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A handheld electronic guidebook on a beach towel in deep space, with an entry for each meter.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.improbable.guidebook",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Improbable Guidebook",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

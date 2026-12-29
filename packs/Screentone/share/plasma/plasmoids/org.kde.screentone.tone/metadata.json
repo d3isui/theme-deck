@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{ "Name": "Tone" }],
+    "Category": "System Information",
+    "Description": "A manga panel of readings: the time in heavy ink, then processor, memory, graphics and video memory shaded with halftone dots that grow denser as each one climbs",
+    "Icon": "draw-halfcircle3",
+    "Id": "org.kde.screentone.tone",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Tone",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

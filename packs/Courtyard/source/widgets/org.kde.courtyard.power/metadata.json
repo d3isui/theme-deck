@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Power"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A pie-cut power meter for the processor, the time, and counters of stars, coins and blue coins for the rest.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.courtyard.power",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Power",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

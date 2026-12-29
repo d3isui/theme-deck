@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{ "Name": "Horizon" }],
+    "Category": "System Information",
+    "Description": "Copper rings for processor and memory, the time, the date a thousand years on and the next airship",
+    "Icon": "weather-clear",
+    "Id": "org.kde.skyport.horizon",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Horizon",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

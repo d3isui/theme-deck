@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Blackledger Ledger"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A candlelit ledger with the readings written in a gothic hand and a desk clock.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.blackledger.ledger",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Blackledger Ledger",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="182" height="22" viewBox="0 0 182 22">
+<g id="active-center"><rect x="0" y="0" width="22" height="22" style="fill:#000000;fill-opacity:0;stroke:none" /><g transform="translate(0,0)"><rect x="7.500" y="7.500" width="7.000" height="7.000" rx="1.5" ry="1.5" style="fill:none;stroke:#1d1e21;stroke-opacity:0.72;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round" /></g></g>
+<g id="hover-center"><rect x="26" y="0" width="22" height="22" style="fill:#000000;fill-opacity:0;stroke:none" /><g transform="translate(26,0)"></g></g>
+<g id="pressed-center"><rect x="52" y="0" width="22" height="22" style="fill:#000000;fill-opacity:0;stroke:none" /><g transform="translate(52,0)"></g></g>
+<g id="inactive-center"><rect x="78" y="0" width="22" height="22" style="fill:#000000;fill-opacity:0;stroke:none" /><g transform="translate(78,0)"></g></g>
+<g id="hover-inactive-center"><rect x="104" y="0" width="22" height="22" style="fill:#000000;fill-opacity:0;stroke:none" /><g transform="translate(104,0)"></g></g>
+<g id="pressed-inactive-center"><rect x="130" y="0" width="22" height="22" style="fill:#000000;fill-opacity:0;stroke:none" /><g transform="translate(130,0)"></g></g>
+<g id="deactivated-center"><rect x="156" y="0" width="22" height="22" style="fill:#000000;fill-opacity:0;stroke:none" /><g transform="translate(156,0)"></g></g>
+<g id="deactivated-inactive-center"><rect x="156" y="0" width="22" height="22" style="fill:#000000;fill-opacity:0;stroke:none" /><g transform="translate(156,0)"></g></g>
+</svg>

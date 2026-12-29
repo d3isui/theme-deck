@@ -1,0 +1,16 @@
+{
+  "KPackageStructure": "Plasma/LookAndFeel",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Bauhaus Charcoal"
+      }
+    ],
+    "Description": "Primary colours, heavy rules, shape buttons.",
+    "Id": "org.kde.bauhaus.charcoal.desktop",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Bauhaus Charcoal",
+    "Version": "1.0"
+  },
+  "X-Plasma-APIVersion": "2"
+}

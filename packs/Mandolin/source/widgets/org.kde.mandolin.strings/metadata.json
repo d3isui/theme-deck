@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Mandolin Strings"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A mandolin above a blue bay, its string pairs vibrating with each reading.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.mandolin.strings",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Mandolin Strings",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{ "Name": "Tracklist" }],
+    "Category": "System Information",
+    "Description": "Your system as a numbered track list in stencil type",
+    "Icon": "view-media-playlist",
+    "Id": "org.kde.stencil.tracklist",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Tracklist",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

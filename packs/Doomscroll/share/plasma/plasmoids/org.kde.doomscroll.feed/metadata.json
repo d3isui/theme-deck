@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{ "Name": "Feed" }],
+    "Category": "System Information",
+    "Description": "An 80s VHS cover about never logging off: the time in mint script, a helmet visor reflecting your stats, and lightning that cracks harder as the processor works",
+    "Icon": "internet-services",
+    "Id": "org.kde.doomscroll.feed",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Feed",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

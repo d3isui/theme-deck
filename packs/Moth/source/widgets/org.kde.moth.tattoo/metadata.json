@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Tattoo"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "Fine-line tattoo flash on wet slate: a moth on a fern whose wing panels fill with your readings, and six guitar strings that shiver with the load.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.moth.tattoo",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Tattoo",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{ "Name": "Dossier" }],
+    "Category": "System Information",
+    "Description": "A secret agent's dossier on this machine: readings start blacked out and are revealed one by one, under a red classified stamp",
+    "Icon": "document-encrypt",
+    "Id": "org.kde.trenchcoat.dossier",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Dossier",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

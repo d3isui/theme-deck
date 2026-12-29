@@ -1,0 +1,16 @@
+{
+  "KPackageStructure": "Plasma/LookAndFeel",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Midnight Run Daybreak"
+      }
+    ],
+    "Description": "Bridge HUD in green, cyan and orange.",
+    "Id": "org.kde.midnightrun.daybreak.desktop",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Midnight Run Daybreak",
+    "Version": "1.0"
+  },
+  "X-Plasma-APIVersion": "2"
+}

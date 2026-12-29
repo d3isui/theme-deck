@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Jury"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A jury room from above: twelve ballots that read guilty as the processor gets busy, a wall clock, a turning fan and a pencil notepad.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.verdict.jury",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Jury",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Sourzest Slices"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A mossy live oak and four lemon slices filling segment by segment with each reading.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.sourzest.slices",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Sourzest Slices",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

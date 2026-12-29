@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{ "Name": "Orrery" }],
+    "Category": "System Information",
+    "Description": "Your machine as a score: cells with serif numerals and level rules",
+    "Icon": "utilities-system-monitor",
+    "Id": "org.kde.orrery.score",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Orrery Score",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

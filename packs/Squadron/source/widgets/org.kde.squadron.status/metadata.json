@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{ "Name": "Squad Status" }],
+    "Category": "System Information",
+    "Description": "Four wingmen and their shields: processor, memory, graphics and video memory, plus the mission clock",
+    "Icon": "starred",
+    "Id": "org.kde.squadron.status",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Squad Status",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

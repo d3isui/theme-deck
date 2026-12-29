@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Boons"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A card of blessings framed in gold: the time and four boons for processor, memory, graphics load and video memory.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.styx.boons",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Boons",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

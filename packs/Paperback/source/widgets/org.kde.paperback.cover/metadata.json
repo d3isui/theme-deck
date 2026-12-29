@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{ "Name": "Cover Story" }],
+    "Category": "System Information",
+    "Description": "This week's cover of a cheap crime magazine: the time in the masthead, an issue number and a price, and lurid headlines about the processor, memory, graphics and video memory",
+    "Icon": "story-editor",
+    "Id": "org.kde.paperback.cover",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Cover Story",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

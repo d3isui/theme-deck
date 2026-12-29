@@ -1,0 +1,16 @@
+{
+  "KPackageStructure": "Plasma/LookAndFeel",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Sorbet Cocoa"
+      }
+    ],
+    "Description": "Thick outlines, hard shadows, soft colours.",
+    "Id": "org.kde.sorbet.cocoa.desktop",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Sorbet Cocoa",
+    "Version": "1.0"
+  },
+  "X-Plasma-APIVersion": "2"
+}

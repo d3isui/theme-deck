@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{ "Name": "Safecracker" }],
+    "Category": "System Information",
+    "Description": "A jewel thief's night out: a safe dial that turns with the processor and a velvet tray of gems that light up with memory, the graphics card, video memory and disk",
+    "Icon": "emblem-favorite",
+    "Id": "org.kde.jewelbox.safe",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Safecracker",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

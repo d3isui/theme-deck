@@ -1,0 +1,16 @@
+{
+  "KPackageStructure": "Plasma/LookAndFeel",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Quartet Smoke"
+      }
+    ],
+    "Description": "The rounded grey console with the four coloured buttons.",
+    "Id": "org.kde.quartet.smoke.desktop",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Quartet Smoke",
+    "Version": "1.0"
+  },
+  "X-Plasma-APIVersion": "2"
+}

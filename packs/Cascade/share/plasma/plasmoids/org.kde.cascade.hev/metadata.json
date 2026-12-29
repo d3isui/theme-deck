@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Hev"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A facility monitor: a green beam in a sample chamber that brightens with the load, an amber suit HUD, a tram map with a station per core and a sector sign.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.cascade.hev",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Hev",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

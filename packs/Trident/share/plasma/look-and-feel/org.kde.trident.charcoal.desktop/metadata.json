@@ -1,0 +1,16 @@
+{
+  "KPackageStructure": "Plasma/LookAndFeel",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Trident Charcoal"
+      }
+    ],
+    "Description": "The charcoal console with the three-handled pad: chunky plastic in red, green, blue and yellow.",
+    "Id": "org.kde.trident.charcoal.desktop",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Trident Charcoal",
+    "Version": "1.0"
+  },
+  "X-Plasma-APIVersion": "2"
+}

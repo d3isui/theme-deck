@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Wingbell Mainstreet"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A snowy main street of lit windows, a tree of little bells and a ledger card.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.wingbell.mainstreet",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Wingbell Mainstreet",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

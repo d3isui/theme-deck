@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Clock"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A great clock face with real hands in front of a swirling time gate, a swinging pendulum and four lamps along a timeline for your readings.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.timegate.clock",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Clock",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

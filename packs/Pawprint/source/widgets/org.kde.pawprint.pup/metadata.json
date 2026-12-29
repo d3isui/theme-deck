@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{ "Name": "Pup Status" }],
+    "Category": "System Information",
+    "Description": "A little black-and-tan dog keeping an eye on your machine: its ears perk up as the processor gets busy, and it reports everything in dog",
+    "Icon": "emblem-favorite",
+    "Id": "org.kde.pawprint.pup",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Pup Status",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

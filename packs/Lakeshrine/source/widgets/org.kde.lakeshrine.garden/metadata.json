@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Lakeshrine Garden"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A hilltop shrine above a lake, with carrot tops growing as tall as each reading.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.lakeshrine.garden",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Lakeshrine Garden",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

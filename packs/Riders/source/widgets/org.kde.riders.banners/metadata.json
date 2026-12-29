@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Banners"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A golden hall on a green hill with four green banners hoisted as high as your readings and riders' spears on the ridge for busy cores.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.riders.banners",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Banners",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

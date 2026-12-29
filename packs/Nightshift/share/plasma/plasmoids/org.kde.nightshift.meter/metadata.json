@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Nightshift Meter"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A rainy windshield of neon at night with a cab fare meter of the system's meters.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.nightshift.meter",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Nightshift Meter",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

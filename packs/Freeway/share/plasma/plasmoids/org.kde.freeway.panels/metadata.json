@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Panels"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "Box-art comic panels: the time over a sunset with palms, a sweeping radar with health and armour lines, and bold flat panels for graphics, video memory, load and uptime.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.freeway.panels",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Panels",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

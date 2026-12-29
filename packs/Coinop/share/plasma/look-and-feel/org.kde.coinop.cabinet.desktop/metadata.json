@@ -1,0 +1,16 @@
+{
+  "KPackageStructure": "Plasma/LookAndFeel",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Coinop Cabinet"
+      }
+    ],
+    "Description": "An early-nineties street-fighting arcade cabinet: marquee bulbs, push-buttons and yellow lifebars.",
+    "Id": "org.kde.coinop.cabinet.desktop",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Coinop Cabinet",
+    "Version": "1.0"
+  },
+  "X-Plasma-APIVersion": "2"
+}

@@ -1,0 +1,16 @@
+{
+  "KPackageStructure": "Plasma/LookAndFeel",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Revenge Rice"
+      }
+    ],
+    "Description": "A brush-painted fighter HUD: glossy lifebars, a K.O. badge, ink strokes and revenge gauges.",
+    "Id": "org.kde.revenge.rice.desktop",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Revenge Rice",
+    "Version": "1.0"
+  },
+  "X-Plasma-APIVersion": "2"
+}

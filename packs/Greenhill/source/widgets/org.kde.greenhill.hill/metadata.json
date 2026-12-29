@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Hill"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A green hillside of round-doored homes whose windows glow with your readings, chimney smoke, a glinting gold ring and a signpost with the load.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.greenhill.hill",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Hill",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

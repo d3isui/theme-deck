@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Gauges"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "An undersea deco plaque: the time in gilt lettering, a brass porthole pressure dial for the processor with rising bubbles, and three glass vials.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.bathysphere.gauges",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Gauges",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

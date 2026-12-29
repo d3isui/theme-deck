@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Twinsun Binary"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A desert homestead under two setting suns, with moisture towers filled to each reading.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.twinsun.binary",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Twinsun Binary",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

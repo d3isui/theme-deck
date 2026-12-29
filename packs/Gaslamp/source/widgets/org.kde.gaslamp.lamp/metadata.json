@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Lamp"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A street corner on the night of the hunt: spires against a pale moon, a flickering gas lamp, fog, health and stamina bars and an engraved plaque.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.gaslamp.lamp",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Lamp",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

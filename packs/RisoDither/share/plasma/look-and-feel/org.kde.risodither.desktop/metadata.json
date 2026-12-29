@@ -1,0 +1,16 @@
+{
+  "KPackageStructure": "Plasma/LookAndFeel",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Riso Dither"
+      }
+    ],
+    "Description": "Risograph inks and ordered dithering on deep navy.",
+    "Id": "org.kde.risodither.desktop",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Riso Dither",
+    "Version": "1.0"
+  },
+  "X-Plasma-APIVersion": "2"
+}

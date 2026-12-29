@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Redclay Skyline"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A burning orange sunset over red clay with magnolia buds opening to each reading.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.redclay.horizon",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Redclay Skyline",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

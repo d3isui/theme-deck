@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Riverbank Floats"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A river with a rowing boat and four fishing floats sinking with each reading.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.riverbank.floats",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Riverbank Floats",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

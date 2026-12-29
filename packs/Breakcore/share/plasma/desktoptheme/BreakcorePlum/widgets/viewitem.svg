@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="114" height="131" viewBox="0 0 114 131">
+<style type="text/css" id="current-color-scheme">
+.ColorScheme-Text { color:#f0ecf0; }
+.ColorScheme-Background { color:#1a0e1a; }
+.ColorScheme-Highlight { color:#e22238; }
+.ColorScheme-ViewBackground { color:#100810; }
+.ColorScheme-NeutralText { color:#f0c850; }
+.ColorScheme-NegativeText { color:#ff465a; }
+.ColorScheme-PositiveText { color:#8cdca0; }
+.ColorScheme-LinkText { color:#f07896; }
+</style>
+<g id="normal-topleft">
+<rect x="0" y="0" width="6" height="6" style="fill:#000000;fill-opacity:0;stroke:none"/>
+
+</g>
+<g id="normal-top">
+<rect x="12" y="0" width="8" height="6" style="fill:#000000;fill-opacity:0;stroke:none"/>
+
+</g>
+<g id="normal-topright">
+<rect x="26" y="0" width="6" height="6" style="fill:#000000;fill-opacity:0;stroke:none"/>
+
+</g>
+<g id="normal-left">
+<rect x="38" y="0" width="6" height="8" style="fill:#000000;fill-opacity:0;stroke:none"/>
+
+</g>
+<g id="normal-center">
+<rect x="50" y="0" width="8" height="8" style="fill:#000000;fill-opacity:0;stroke:none"/>
+
+</g>
+<g id="normal-right">
+<rect x="64" y="0" width="6" height="8" style="fill:#000000;fill-opacity:0;stroke:none"/>
+
+</g>
+<g id="normal-bottomleft">
+<rect x="76" y="0" width="6" height="6" style="fill:#000000;fill-opacity:0;stroke:none"/>
+
+</g>
+<g id="normal-bottom">
+<rect x="88" y="0" width="8" height="6" style="fill:#000000;fill-opacity:0;stroke:none"/>
+
+</g>
+<g id="normal-bottomright">
+<rect x="102" y="0" width="6" height="6" style="fill:#000000;fill-opacity:0;stroke:none"/>
+
+</g>
+<rect id="normal-hint-left-margin" x="0" y="14" width="10" height="1" style="fill:#ff00ff;fill-opacity:0;stroke:none"/>
+<rect id="normal-hint-top-margin" x="16" y="14" width="1" height="5" style="fill:#ff00ff;fill-opacity:0;stroke:none"/>
+<rect id="normal-hint-right-margin" x="23" y="14" width="10" height="1" style="fill:#ff00ff;fill-opacity:0;stroke:none"/>
+<rect id="normal-hint-bottom-margin" x="39" y="14" width="1" height="5" style="fill:#ff00ff;fill-opacity:0;stroke:none"/>
+<g id="hover-topleft">
+<rect x="0" y="25" width="6" height="6" style="fill:#000000;fill-opacity:0;stroke:none"/>
+<path d="M0.000,25.000 L6.000,25.000 L6.000,31.000 L0.000,31.000 Z" class="ColorScheme-Highlight" style="fill:currentColor;fill-opacity:0.180;stroke:none"/>
+</g>
+<g id="hover-top">
+<rect x="12" y="25" width="8" height="6" style="fill:#000000;fill-opacity:0;stroke:none"/>
+<rect x="12.000" y="25.000" width="8.000" height="6.000" class="ColorScheme-Highlight" style="fill:currentColor;fill-opacity:0.180;stroke:none"/>
+</g>
+<g id="hover-topright">
+<rect x="26" y="25" width="6" height="6" style="fill:#000000;fill-opacity:0;stroke:none"/>
+<path d="M32.000,25.000 L26.000,25.000 L26.000,31.000 L32.000,31.000 Z" class="ColorScheme-Highlight" style="fill:currentColor;fill-opacity:0.180;stroke:none"/>
+</g>
+<g id="hover-left">
+<rect x="38" y="25" width="6" height="8" style="fill:#000000;fill-opacity:0;stroke:none"/>
+<rect x="38.000" y="25.000" width="6.000" height="8.000" class="ColorScheme-Highlight" style="fill:currentColor;fill-opacity:0.180;stroke:none"/>
+</g>
+<g id="hover-center">
+<rect x="50" y="25" width="8" height="8" style="fill:#000000;fill-opacity:0;stroke:none"/>
+<rect x="50.000" y="25.000" width="8.000" height="8.000" class="ColorScheme-Highlight" style="fill:currentColor;fill-opacity:0.180;stroke:none"/>
+</g>
+<g id="hover-right">
+<rect x="64" y="25" width="6" height="8" style="fill:#000000;fill-opacity:0;stroke:none"/>
+<rect x="64.000" y="25.000" width="6.000" height="8.000" class="ColorScheme-Highlight" style="fill:currentColor;fill-opacity:0.180;stroke:none"/>
+</g>
+<g id="hover-bottomleft">
+<rect x="76" y="25" width="6" height="6" style="fill:#000000;fill-opacity:0;stroke:none"/>
+<path d="M76.000,31.000 L82.000,31.000 L82.000,25.000 L76.000,25.000 Z" class="ColorScheme-Highlight" style="fill:currentColor;fill-opacity:0.180;stroke:none"/>
+</g>
+<g id="hover-bottom">
+<rect x="88" y="25" width="8" height="6" style="fill:#000000;fill-opacity:0;stroke:none"/>
+<rect x="88.000" y="25.000" width="8.000" height="6.000" class="ColorScheme-Highlight" style="fill:currentColor;fill-opacity:0.180;stroke:none"/>
+</g>
+<g id="hover-bottomright">
+<rect x="102" y="25" width="6" height="6" style="fill:#000000;fill-opacity:0;stroke:none"/>
+<path d="M108.000,31.000 L102.000,31.000 L102.000,25.000 L108.000,25.000 Z" class="ColorScheme-Highlight" style="fill:currentColor;fill-opacity:0.180;stroke:none"/>
+</g>
+<rect id="hover-hint-left-margin" x="0" y="39" width="10" height="1" style="fill:#ff00ff;fill-opacity:0;stroke:none"/>
+<rect id="hover-hint-top-margin" x="16" y="39" width="1" height="5" style="fill:#ff00ff;fill-opacity:0;stroke:none"/>
+<rect id="hover-hint-right-margin" x="23" y="39" width="10" height="1" style="fill:#ff00ff;fill-opacity:0;stroke:none"/>
+<rect id="hover-hint-bottom-margin" x="39" y="39" width="1" height="5" style="fill:#ff00ff;fill-opacity:0;stroke:none"/>
+<g id="focus-topleft">
+<rect x="0" y="50" width="6" height="6" style="fill:#000000;fill-opacity:0;stroke:none"/>
+
+</g>
+<g id="focus-top">
+<rect x="12" y="50" width="8" height="6" style="fill:#000000;fill-opacity:0;stroke:none"/>
+
+</g>
+<g id="focus-topright">
+<rect x="26" y="50" width="6" height="6" style="fill:#000000;fill-opacity:0;stroke:none"/>
+
+</g>
+<g id="focus-left">
+<rect x="38" y="50" width="6" height="8" style="fill:#000000;fill-opacity:0;stroke:none"/>
+
+</g>
+<g id="focus-center">
+<rect x="50" y="50" width="8" height="8" style="fill:#000000;fill-opacity:0;stroke:none"/>
+
+</g>
+<g id="focus-right">
+<rect x="64" y="50" width="6" height="8" style="fill:#000000;fill-opacity:0;stroke:none"/>
+
+</g>
+<g id="focus-bottomleft">
+<rect x="76" y="50" width="6" height="6" style="fill:#000000;fill-opacity:0;stroke:none"/>
+
+</g>
+<g id="focus-bottom">
+<rect x="88" y="50" width="8" height="6" style="fill:#000000;fill-opacity:0;stroke:none"/>
+
+</g>
+<g id="focus-bottomright">
+<rect x="102" y="50" width="6" height="6" style="fill:#000000;fill-opacity:0;stroke:none"/>
+
+</g>
+<rect id="focus-hint-left-margin" x="0" y="64" width="10" height="1" style="fill:#ff00ff;fill-opacity:0;stroke:none"/>
+<rect id="focus-hint-top-margin" x="16" y="64" width="1" height="5" style="fill:#ff00ff;fill-opacity:0;stroke:none"/>
+<rect id="focus-hint-right-margin" x="23" y="64" width="10" height="1" style="fill:#ff00ff;fill-opacity:0;stroke:none"/>
+<rect id="focus-hint-bottom-margin" x="39" y="64" width="1" height="5" style="fill:#ff00ff;fill-opacity:0;stroke:none"/>
+<g id="selected-topleft">
+<rect x="0" y="75" width="6" height="6" style="fill:#000000;fill-opacity:0;stroke:none"/>
+<path d="M0.000,75.000 L6.000,75.000 L6.000,81.000 L0.000,81.000 Z" class="ColorScheme-Highlight" style="fill:currentColor;fill-opacity:0.450;stroke:none"/>
+</g>
+<g id="selected-top">
+<rect x="12" y="75" width="8" height="6" style="fill:#000000;fill-opacity:0;stroke:none"/>
+<rect x="12.000" y="75.000" width="8.000" height="6.000" class="ColorScheme-Highlight" style="fill:currentColor;fill-opacity:0.450;stroke:none"/>
+</g>
+<g id="selected-topright">
+<rect x="26" y="75" width="6" height="6" style="fill:#000000;fill-opacity:0;stroke:none"/>
+<path d="M32.000,75.000 L26.000,75.000 L26.000,81.000 L32.000,81.000 Z" class="ColorScheme-Highlight" style="fill:currentColor;fill-opacity:0.450;stroke:none"/>
+</g>
+<g id="selected-left">
+<rect x="38" y="75" width="6" height="8" style="fill:#000000;fill-opacity:0;stroke:none"/>
+<rect x="38.000" y="75.000" width="6.000" height="8.000" class="ColorScheme-Highlight" style="fill:currentColor;fill-opacity:0.450;stroke:none"/>
+</g>
+<g id="selected-center">
+<rect x="50" y="75" width="8" height="8" style="fill:#000000;fill-opacity:0;stroke:none"/>
+<rect x="50.000" y="75.000" width="8.000" height="8.000" class="ColorScheme-Highlight" style="fill:currentColor;fill-opacity:0.450;stroke:none"/>
+</g>
+<g id="selected-right">
+<rect x="64" y="75" width="6" height="8" style="fill:#000000;fill-opacity:0;stroke:none"/>
+<rect x="64.000" y="75.000" width="6.000" height="8.000" class="ColorScheme-Highlight" style="fill:currentColor;fill-opacity:0.450;stroke:none"/>
+</g>
+<g id="selected-bottomleft">
+<rect x="76" y="75" width="6" height="6" style="fill:#000000;fill-opacity:0;stroke:none"/>
+<path d="M76.000,81.000 L82.000,81.000 L82.000,75.000 L76.000,75.000 Z" class="ColorScheme-Highlight" style="fill:currentColor;fill-opacity:0.450;stroke:none"/>
+</g>
+<g id="selected-bottom">
+<rect x="88" y="75" width="8" height="6" style="fill:#000000;fill-opacity:0;stroke:none"/>
+<rect x="88.000" y="75.000" width="8.000" height="6.000" class="ColorScheme-Highlight" style="fill:currentColor;fill-opacity:0.450;stroke:none"/>
+</g>
+<g id="selected-bottomright">
+<rect x="102" y="75" width="6" height="6" style="fill:#000000;fill-opacity:0;stroke:none"/>
+<path d="M108.000,81.000 L102.000,81.000 L102.000,75.000 L108.000,75.000 Z" class="ColorScheme-Highlight" style="fill:currentColor;fill-opacity:0.450;stroke:none"/>
+</g>
+<rect id="selected-hint-left-margin" x="0" y="89" width="10" height="1" style="fill:#ff00ff;fill-opacity:0;stroke:none"/>
+<rect id="selected-hint-top-margin" x="16" y="89" width="1" height="5" style="fill:#ff00ff;fill-opacity:0;stroke:none"/>
+<rect id="selected-hint-right-margin" x="23" y="89" width="10" height="1" style="fill:#ff00ff;fill-opacity:0;stroke:none"/>
+<rect id="selected-hint-bottom-margin" x="39" y="89" width="1" height="5" style="fill:#ff00ff;fill-opacity:0;stroke:none"/>
+<g id="selected+hover-topleft">
+<rect x="0" y="100" width="6" height="6" style="fill:#000000;fill-opacity:0;stroke:none"/>
+<path d="M0.000,100.000 L6.000,100.000 L6.000,106.000 L0.000,106.000 Z" class="ColorScheme-Highlight" style="fill:currentColor;fill-opacity:0.550;stroke:none"/>
+</g>
+<g id="selected+hover-top">
+<rect x="12" y="100" width="8" height="6" style="fill:#000000;fill-opacity:0;stroke:none"/>
+<rect x="12.000" y="100.000" width="8.000" height="6.000" class="ColorScheme-Highlight" style="fill:currentColor;fill-opacity:0.550;stroke:none"/>
+</g>
+<g id="selected+hover-topright">
+<rect x="26" y="100" width="6" height="6" style="fill:#000000;fill-opacity:0;stroke:none"/>
+<path d="M32.000,100.000 L26.000,100.000 L26.000,106.000 L32.000,106.000 Z" class="ColorScheme-Highlight" style="fill:currentColor;fill-opacity:0.550;stroke:none"/>
+</g>
+<g id="selected+hover-left">
+<rect x="38" y="100" width="6" height="8" style="fill:#000000;fill-opacity:0;stroke:none"/>
+<rect x="38.000" y="100.000" width="6.000" height="8.000" class="ColorScheme-Highlight" style="fill:currentColor;fill-opacity:0.550;stroke:none"/>
+</g>
+<g id="selected+hover-center">
+<rect x="50" y="100" width="8" height="8" style="fill:#000000;fill-opacity:0;stroke:none"/>
+<rect x="50.000" y="100.000" width="8.000" height="8.000" class="ColorScheme-Highlight" style="fill:currentColor;fill-opacity:0.550;stroke:none"/>
+</g>
+<g id="selected+hover-right">
+<rect x="64" y="100" width="6" height="8" style="fill:#000000;fill-opacity:0;stroke:none"/>
+<rect x="64.000" y="100.000" width="6.000" height="8.000" class="ColorScheme-Highlight" style="fill:currentColor;fill-opacity:0.550;stroke:none"/>
+</g>
+<g id="selected+hover-bottomleft">
+<rect x="76" y="100" width="6" height="6" style="fill:#000000;fill-opacity:0;stroke:none"/>
+<path d="M76.000,106.000 L82.000,106.000 L82.000,100.000 L76.000,100.000 Z" class="ColorScheme-Highlight" style="fill:currentColor;fill-opacity:0.550;stroke:none"/>
+</g>
+<g id="selected+hover-bottom">
+<rect x="88" y="100" width="8" height="6" style="fill:#000000;fill-opacity:0;stroke:none"/>
+<rect x="88.000" y="100.000" width="8.000" height="6.000" class="ColorScheme-Highlight" style="fill:currentColor;fill-opacity:0.550;stroke:none"/>
+</g>
+<g id="selected+hover-bottomright">
+<rect x="102" y="100" width="6" height="6" style="fill:#000000;fill-opacity:0;stroke:none"/>
+<path d="M108.000,106.000 L102.000,106.000 L102.000,100.000 L108.000,100.000 Z" class="ColorScheme-Highlight" style="fill:currentColor;fill-opacity:0.550;stroke:none"/>
+</g>
+<rect id="selected+hover-hint-left-margin" x="0" y="114" width="10" height="1" style="fill:#ff00ff;fill-opacity:0;stroke:none"/>
+<rect id="selected+hover-hint-top-margin" x="16" y="114" width="1" height="5" style="fill:#ff00ff;fill-opacity:0;stroke:none"/>
+<rect id="selected+hover-hint-right-margin" x="23" y="114" width="10" height="1" style="fill:#ff00ff;fill-opacity:0;stroke:none"/>
+<rect id="selected+hover-hint-bottom-margin" x="39" y="114" width="1" height="5" style="fill:#ff00ff;fill-opacity:0;stroke:none"/>
+</svg>

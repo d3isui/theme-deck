@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Units"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "Which of your common services are running, as a checklist, with htop-style bars underneath",
+    "Icon": "preferences-system-services",
+    "Id": "org.kde.bokeh.units",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Units",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

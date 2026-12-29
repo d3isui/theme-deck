@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Celebration Records"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A black-and-white party with four records spinning faster with each reading.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.celebration.records",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Celebration Records",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

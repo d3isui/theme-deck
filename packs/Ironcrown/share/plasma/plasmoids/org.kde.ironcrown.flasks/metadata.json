@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{ "Name": "Flasks" }],
+    "Category": "System Information",
+    "Description": "A hero's belt in an iron frame: a blood orb for the processor and a mana orb for memory, with flasks for the graphics card, video memory, disk and heat",
+    "Icon": "flask",
+    "Id": "org.kde.ironcrown.flasks",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Flasks",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

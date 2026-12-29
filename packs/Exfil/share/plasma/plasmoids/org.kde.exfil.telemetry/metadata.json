@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{ "Name": "Telemetry" }],
+    "Category": "System Information",
+    "Description": "A runner's HUD: processor, memory, graphics and video memory in tall readouts, and the next extraction window",
+    "Icon": "network-wireless",
+    "Id": "org.kde.exfil.telemetry",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Telemetry",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

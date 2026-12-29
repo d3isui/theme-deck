@@ -1,0 +1,16 @@
+{
+  "KPackageStructure": "Plasma/LookAndFeel",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Encore Arena"
+      }
+    ],
+    "Description": "A garage band playing its way to sold-out arenas: note highway, crowd meter, overdrive and stage lights.",
+    "Id": "org.kde.encore.arena.desktop",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Encore Arena",
+    "Version": "1.0"
+  },
+  "X-Plasma-APIVersion": "2"
+}

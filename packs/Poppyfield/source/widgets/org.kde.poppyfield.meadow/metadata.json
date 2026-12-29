@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Poppyfield Meadow"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A summer meadow with a lark overhead and rows of poppies blooming with each reading.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.poppyfield.meadow",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Poppyfield Meadow",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

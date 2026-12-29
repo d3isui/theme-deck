@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Recon"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A night-vision recon feed: a scrolling compass strip over the time, a sweeping radar with a blip per core, stencilled counts and a magazine for memory.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.ghillie.recon",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Recon",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

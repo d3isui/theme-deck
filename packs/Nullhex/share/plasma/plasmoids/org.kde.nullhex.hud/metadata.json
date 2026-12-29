@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{ "Name": "Match HUD" }],
+    "Category": "System Information",
+    "Description": "An esports match overlay: the clock as match time, hex badges and slanted stat bars for the processor, memory, graphics and video memory",
+    "Icon": "input-gaming",
+    "Id": "org.kde.nullhex.hud",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Match HUD",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

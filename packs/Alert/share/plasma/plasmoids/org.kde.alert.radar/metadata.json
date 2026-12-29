@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Radar"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "An infiltration radar: patrols with vision cones for busy cores, a CLEAR, CAUTION or ALERT phase from the processor, a LIFE bar and readouts.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.alert.radar",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Radar",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

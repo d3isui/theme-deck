@@ -1,0 +1,16 @@
+{
+  "KPackageStructure": "Plasma/LookAndFeel",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Mobile Gallery"
+      }
+    ],
+    "Description": "A kinetic sculpture in a white gallery.",
+    "Id": "org.kde.mobile.gallery.desktop",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Mobile Gallery",
+    "Version": "1.0"
+  },
+  "X-Plasma-APIVersion": "2"
+}

@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Heat"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "The time, your heat level, your cash and what is on the radio",
+    "Icon": "weather-clear",
+    "Id": "org.kde.oceandrive.heat",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Heat",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

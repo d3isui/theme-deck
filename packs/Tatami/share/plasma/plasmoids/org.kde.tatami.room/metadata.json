@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Room"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A quiet room seen from low down: tatami, paper screens, a harbour town with a slow ship, and a red kettle whose steam rises with the processor.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.tatami.room",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Room",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

@@ -1,0 +1,16 @@
+{
+  "KPackageStructure": "Plasma/LookAndFeel",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Mainframe Greenbar"
+      }
+    ],
+    "Description": "Green-bar printout by day, amber phosphor by night.",
+    "Id": "org.kde.mainframe.greenbar.desktop",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Mainframe Greenbar",
+    "Version": "1.0"
+  },
+  "X-Plasma-APIVersion": "2"
+}

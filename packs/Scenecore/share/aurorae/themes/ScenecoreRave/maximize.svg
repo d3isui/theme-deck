@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="210" height="24" viewBox="0 0 210 24">
+<g id="active-center"><rect x="0" y="0" width="24" height="24" style="fill:#000000;fill-opacity:0;stroke:none" /><g transform="translate(0,0)"><circle cx="12.0" cy="13.2" r="7.5" style="fill:#1c6294;fill-opacity:1" />
+<circle cx="12.0" cy="11.4" r="7.5" style="fill:#28a8ff;fill-opacity:1;stroke:#0e0c12;stroke-opacity:1;stroke-width:1.2" />
+<ellipse cx="10.0" cy="8.4" rx="3.38" ry="1.88" style="fill:#ffffff;fill-opacity:0.55" /></g></g>
+<g id="hover-center"><rect x="30" y="0" width="24" height="24" style="fill:#000000;fill-opacity:0;stroke:none" /><g transform="translate(30,0)"><circle cx="12.0" cy="13.2" r="8.5" style="fill:#1c6294;fill-opacity:1" />
+<circle cx="12.0" cy="11.4" r="8.5" style="fill:#28a8ff;fill-opacity:1;stroke:#0e0c12;stroke-opacity:1;stroke-width:1.2" />
+<ellipse cx="10.0" cy="8.4" rx="3.83" ry="2.12" style="fill:#ffffff;fill-opacity:0.55" />
+<path d="M12.0,8.8 L12.0,15.2 M8.8,12.0 L15.2,12.0" style="fill:none;stroke:#ffffff;stroke-width:1.8;stroke-linecap:round" /></g></g>
+<g id="pressed-center"><rect x="60" y="0" width="24" height="24" style="fill:#000000;fill-opacity:0;stroke:none" /><g transform="translate(60,0)"><circle cx="12.0" cy="13.2" r="8.5" style="fill:#1c6294;fill-opacity:1" />
+<circle cx="12.0" cy="12.0" r="8.5" style="fill:#28a8ff;fill-opacity:1;stroke:#0e0c12;stroke-opacity:1;stroke-width:1.2" />
+<ellipse cx="10.0" cy="8.4" rx="3.83" ry="2.12" style="fill:#ffffff;fill-opacity:0.55" />
+<path d="M12.0,8.8 L12.0,15.2 M8.8,12.0 L15.2,12.0" style="fill:none;stroke:#ffffff;stroke-width:1.8;stroke-linecap:round" /></g></g>
+<g id="inactive-center"><rect x="90" y="0" width="24" height="24" style="fill:#000000;fill-opacity:0;stroke:none" /><g transform="translate(90,0)"><circle cx="12.0" cy="13.2" r="7.5" style="fill:#445f78;fill-opacity:1" />
+<circle cx="12.0" cy="11.4" r="7.5" style="fill:#70a3cc;fill-opacity:1;stroke:#0e0c12;stroke-opacity:1;stroke-width:1.2" />
+<ellipse cx="10.0" cy="8.4" rx="3.38" ry="1.88" style="fill:#ffffff;fill-opacity:0.55" /></g></g>
+<g id="hover-inactive-center"><rect x="120" y="0" width="24" height="24" style="fill:#000000;fill-opacity:0;stroke:none" /><g transform="translate(120,0)"><circle cx="12.0" cy="13.2" r="8.5" style="fill:#445f78;fill-opacity:1" />
+<circle cx="12.0" cy="11.4" r="8.5" style="fill:#70a3cc;fill-opacity:1;stroke:#0e0c12;stroke-opacity:1;stroke-width:1.2" />
+<ellipse cx="10.0" cy="8.4" rx="3.83" ry="2.12" style="fill:#ffffff;fill-opacity:0.55" />
+<path d="M12.0,8.8 L12.0,15.2 M8.8,12.0 L15.2,12.0" style="fill:none;stroke:#ffffff;stroke-width:1.8;stroke-linecap:round" /></g></g>
+<g id="pressed-inactive-center"><rect x="150" y="0" width="24" height="24" style="fill:#000000;fill-opacity:0;stroke:none" /><g transform="translate(150,0)"><circle cx="12.0" cy="13.2" r="8.5" style="fill:#445f78;fill-opacity:1" />
+<circle cx="12.0" cy="12.0" r="8.5" style="fill:#70a3cc;fill-opacity:1;stroke:#0e0c12;stroke-opacity:1;stroke-width:1.2" />
+<ellipse cx="10.0" cy="8.4" rx="3.83" ry="2.12" style="fill:#ffffff;fill-opacity:0.55" />
+<path d="M12.0,8.8 L12.0,15.2 M8.8,12.0 L15.2,12.0" style="fill:none;stroke:#ffffff;stroke-width:1.8;stroke-linecap:round" /></g></g>
+<g id="deactivated-center"><rect x="180" y="0" width="24" height="24" style="fill:#000000;fill-opacity:0;stroke:none" /><g transform="translate(180,0)"><circle cx="12.0" cy="13.2" r="7.5" style="fill:#445f78;fill-opacity:0.35" />
+<circle cx="12.0" cy="11.4" r="7.5" style="fill:#70a3cc;fill-opacity:0.35;stroke:#0e0c12;stroke-opacity:0.35;stroke-width:1.2" />
+<ellipse cx="10.0" cy="8.4" rx="3.38" ry="1.88" style="fill:#ffffff;fill-opacity:0.1925" /></g></g>
+<g id="deactivated-inactive-center"><rect x="180" y="0" width="24" height="24" style="fill:#000000;fill-opacity:0;stroke:none" /><g transform="translate(180,0)"><circle cx="12.0" cy="13.2" r="7.5" style="fill:#445f78;fill-opacity:0.35" />
+<circle cx="12.0" cy="11.4" r="7.5" style="fill:#70a3cc;fill-opacity:0.35;stroke:#0e0c12;stroke-opacity:0.35;stroke-width:1.2" />
+<ellipse cx="10.0" cy="8.4" rx="3.38" ry="1.88" style="fill:#ffffff;fill-opacity:0.1925" /></g></g>
+</svg>

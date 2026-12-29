@@ -1,0 +1,16 @@
+{
+  "KPackageStructure": "Plasma/LookAndFeel",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Linefall Square"
+      }
+    ],
+    "Description": "The falling-block puzzle that never ends: pea-green dot-matrix or constructivist red.",
+    "Id": "org.kde.linefall.square.desktop",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Linefall Square",
+    "Version": "1.0"
+  },
+  "X-Plasma-APIVersion": "2"
+}

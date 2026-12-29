@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{ "Name": "Ticker" }],
+    "Category": "System Information",
+    "Description": "The trading floor's big board: the time on a yellow slab, then processor, memory, graphics and video memory quoted like shares, each with its last moves and a tape running underneath",
+    "Icon": "view-statistics",
+    "Id": "org.kde.bullpen.ticker",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Ticker",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

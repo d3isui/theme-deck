@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{ "Name": "City Drop" }],
+    "Category": "System Information",
+    "Description": "A pop-art comic panel: the time in lime over a bright sky, and a city skyline whose towers rise with the processor, memory, graphics and video memory while water swirls past",
+    "Icon": "go-down-skip",
+    "Id": "org.kde.sortie.drop",
+    "License": "CC-BY-SA-4.0",
+    "Name": "City Drop",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

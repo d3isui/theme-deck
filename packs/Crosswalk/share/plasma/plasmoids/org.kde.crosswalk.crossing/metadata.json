@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Crosswalk Crossing"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A leafy street with a zebra crossing and amber globes glowing with each reading.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.crosswalk.crossing",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Crosswalk Crossing",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

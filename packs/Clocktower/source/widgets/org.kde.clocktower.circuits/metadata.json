@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Clocktower Circuits"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A lightning-struck town clock over a dash of glowing segment displays.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.clocktower.circuits",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Clocktower Circuits",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Covehouse Drive"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A grey house above a misty cove, with rhododendron banks blooming to each reading.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.covehouse.drive",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Covehouse Drive",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

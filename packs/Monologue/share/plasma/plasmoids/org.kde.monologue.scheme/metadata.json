@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{ "Name": "Evil Scheme" }],
+    "Category": "System Information",
+    "Description": "A villain announcing the state of the machine at great and redundant length, with a striped dome gauge that fills with the processor",
+    "Icon": "games-config-theme",
+    "Id": "org.kde.monologue.scheme",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Evil Scheme",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

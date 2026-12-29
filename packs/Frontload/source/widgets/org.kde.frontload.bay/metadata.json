@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Bay"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A grey front-loader: red clock digits over four ribbed bars for processor, memory, graphics load and video memory, and a power light that breathes.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.frontload.bay",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Bay",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

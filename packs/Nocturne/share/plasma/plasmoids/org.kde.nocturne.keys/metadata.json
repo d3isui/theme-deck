@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Nocturne Keys"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A piano keyboard in winter light with the meters written as phrases on a sheet.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.nocturne.keys",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Nocturne Keys",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

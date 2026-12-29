@@ -1,0 +1,16 @@
+{
+  "KPackageStructure": "Plasma/LookAndFeel",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Concave Slate"
+      }
+    ],
+    "Description": "The boxy sixteen-bit console: slate greys, vent ribs and purple keys.",
+    "Id": "org.kde.concave.slate.desktop",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Concave Slate",
+    "Version": "1.0"
+  },
+  "X-Plasma-APIVersion": "2"
+}

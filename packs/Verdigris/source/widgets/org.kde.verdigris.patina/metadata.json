@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Patina"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "Old copper gone green: a copper arch holding the clock and four copper rings where teal patina creeps round with processor, memory, graphics load and video memory.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.verdigris.patina",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Patina",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

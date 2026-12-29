@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Stone"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A carved standing stone: the time cut into it, four runes glowing cold blue as brightly as processor, memory, graphics load and video memory, a red load meter and falling snow.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.runestone.stone",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Stone",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

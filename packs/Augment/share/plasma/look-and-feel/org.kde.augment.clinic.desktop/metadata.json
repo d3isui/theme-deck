@@ -1,0 +1,16 @@
+{
+  "KPackageStructure": "Plasma/LookAndFeel",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Augment Clinic"
+      }
+    ],
+    "Description": "A nano-augmented agent uncovering a conspiracy in a city where it's always night.",
+    "Id": "org.kde.augment.clinic.desktop",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Augment Clinic",
+    "Version": "1.0"
+  },
+  "X-Plasma-APIVersion": "2"
+}

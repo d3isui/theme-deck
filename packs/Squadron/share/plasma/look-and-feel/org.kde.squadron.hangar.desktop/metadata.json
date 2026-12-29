@@ -1,0 +1,16 @@
+{
+  "KPackageStructure": "Plasma/LookAndFeel",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Squadron Hangar"
+      }
+    ],
+    "Description": "Purple space, stars and yellow speed stripes.",
+    "Id": "org.kde.squadron.hangar.desktop",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Squadron Hangar",
+    "Version": "1.0"
+  },
+  "X-Plasma-APIVersion": "2"
+}

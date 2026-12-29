@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Round"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "An overhead desert map with two bomb sites where a dot per core pushes or holds, a round timer, money, health and armour and an ammo count.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.crateyard.round",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Round",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

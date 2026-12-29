@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Pixel Clock"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "Blocky digits and a bar for every processor core, like an audio visualiser",
+    "Icon": "clock",
+    "Id": "org.kde.graphite.pixelclock",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Pixel Clock",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

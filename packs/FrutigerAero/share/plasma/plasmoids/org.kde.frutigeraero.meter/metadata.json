@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{ "Name": "Frutiger Aero" }],
+    "Category": "System Information",
+    "Description": "Glossy twin-dial CPU and memory gadget",
+    "Icon": "utilities-system-monitor",
+    "Id": "org.kde.frutigeraero.meter",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Aero Meter",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

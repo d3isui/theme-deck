@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{ "Name": "Ref Sheet" }],
+    "Category": "System Information",
+    "Description": "A character reference sheet for your machine: swatch chips, a mood panel that changes face with the load, and plus-mark meters for each reading",
+    "Icon": "user-identity",
+    "Id": "org.kde.plusmark.sheet",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Ref Sheet",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

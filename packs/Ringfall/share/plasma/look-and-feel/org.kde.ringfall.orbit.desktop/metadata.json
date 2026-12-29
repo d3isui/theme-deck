@@ -1,0 +1,16 @@
+{
+  "KPackageStructure": "Plasma/LookAndFeel",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Ringfall Orbit"
+      }
+    ],
+    "Description": "A soldier stranded on a ring-shaped world: shield cells, a motion tracker and a visor HUD.",
+    "Id": "org.kde.ringfall.orbit.desktop",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Ringfall Orbit",
+    "Version": "1.0"
+  },
+  "X-Plasma-APIVersion": "2"
+}

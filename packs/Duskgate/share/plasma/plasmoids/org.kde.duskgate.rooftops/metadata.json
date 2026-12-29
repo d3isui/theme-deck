@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Duskgate Rooftops"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A huge moon over rooftops and four paper lanterns glowing with each reading.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.duskgate.rooftops",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Duskgate Rooftops",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

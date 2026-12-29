@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Suit"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A suit HUD in amber on dark glass: the time, four boxes for processor, memory, graphics load and video memory, and auxiliary power.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.crowbar.suit",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Suit",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

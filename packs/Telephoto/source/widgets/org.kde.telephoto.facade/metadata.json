@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Telephoto Facade"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "Courtyard windows across the way, watched one at a time through a long lens.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.telephoto.facade",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Telephoto Facade",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

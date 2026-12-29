@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Scrollrun Scroll"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A training scroll of brush strokes as long as each reading, and a steaming noodle stand.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.scrollrun.scroll",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Scrollrun Scroll",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

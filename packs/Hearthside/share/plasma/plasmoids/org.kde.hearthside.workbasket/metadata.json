@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Hearthside Workbasket"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A parlour hearth with a workbasket of wool balls wound to each reading.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.hearthside.workbasket",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Hearthside Workbasket",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

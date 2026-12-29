@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{ "Name": "Cartouche" }],
+    "Category": "System Information",
+    "Description": "The time sealed in a royal cartouche, with readings for the processor, memory, graphics and video memory as striped cobalt-and-gold bands",
+    "Icon": "clock",
+    "Id": "org.kde.nemes.cartouche",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Cartouche",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

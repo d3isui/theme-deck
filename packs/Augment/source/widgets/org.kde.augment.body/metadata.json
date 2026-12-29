@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Body"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "An augmented agent's status: a body diagram shaded by your readings, a bio-energy bar, the time, and an infolink box that types itself out.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.augment.body",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Body",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

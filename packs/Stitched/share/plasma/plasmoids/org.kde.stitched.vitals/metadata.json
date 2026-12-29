@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{ "Name": "Vitals" }],
+    "Category": "System Information",
+    "Description": "A patient chart for your machine: heartbeat, brains, temperature, bolt charge (graphics) and its memory",
+    "Icon": "applications-science",
+    "Id": "org.kde.stitched.vitals",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Vitals",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

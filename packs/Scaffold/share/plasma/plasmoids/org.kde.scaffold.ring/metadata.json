@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Ring"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A black-and-white finale: a launch-tower scaffold with pennants for your readings and a circus parade of figures, one per core.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.scaffold.ring",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Ring",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

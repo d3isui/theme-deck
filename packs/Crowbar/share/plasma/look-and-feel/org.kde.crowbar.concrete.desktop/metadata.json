@@ -1,0 +1,16 @@
+{
+  "KPackageStructure": "Plasma/LookAndFeel",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Crowbar Concrete"
+      }
+    ],
+    "Description": "An occupied city in blue-grey concrete, and a scientist's amber suit HUD.",
+    "Id": "org.kde.crowbar.concrete.desktop",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Crowbar Concrete",
+    "Version": "1.0"
+  },
+  "X-Plasma-APIVersion": "2"
+}

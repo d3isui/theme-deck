@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Marshlight Banquet"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A shuttered room of stopped clocks and four candles burnt down to each reading.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.marshlight.banquet",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Marshlight Banquet",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

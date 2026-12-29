@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Redtape Forms"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "An in-tray of forms in triplicate, stamped one by one, for each of the system's meters.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.redtape.forms",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Redtape Forms",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

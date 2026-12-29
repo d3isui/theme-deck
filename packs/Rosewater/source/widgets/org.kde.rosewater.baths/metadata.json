@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Bathhouse"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A 1920s bathhouse wall: the clock on a plaque by a steaming tub, and rows of terrazzo tiles glazed rose for processor, memory, graphics load and video memory.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.rosewater.baths",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Bathhouse",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

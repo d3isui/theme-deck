@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{ "Name": "Candy Stand" }],
+    "Category": "System Information",
+    "Description": "A scrappy roadside candy stand drawn in boiling ink: the time on a hand-painted sign and a jar of jawbreakers for each reading",
+    "Icon": "emblem-favorite",
+    "Id": "org.kde.culdesac.jars",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Candy Stand",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

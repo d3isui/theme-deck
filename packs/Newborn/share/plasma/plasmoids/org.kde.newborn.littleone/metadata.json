@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Little One"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A little one who sleeps while your machine is calm",
+    "Icon": "face-smile",
+    "Id": "org.kde.newborn.littleone",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Little One",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Grip"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A misty plain where a stone giant stands among ruins and a shaft of light swings across the sky; a pale pink grip ring for the processor and a thin health line.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.lonestone.grip",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Grip",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

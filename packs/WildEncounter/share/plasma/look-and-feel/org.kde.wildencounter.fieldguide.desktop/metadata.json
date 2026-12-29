@@ -1,0 +1,16 @@
+{
+  "KPackageStructure": "Plasma/LookAndFeel",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Wild Encounter Field Guide"
+      }
+    ],
+    "Description": "Battle text boxes, HP plates and tall grass.",
+    "Id": "org.kde.wildencounter.fieldguide.desktop",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Wild Encounter Field Guide",
+    "Version": "1.0"
+  },
+  "X-Plasma-APIVersion": "2"
+}

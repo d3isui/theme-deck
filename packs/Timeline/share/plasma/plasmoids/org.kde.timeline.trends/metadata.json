@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Trends"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "What is happening on your machine, as a list of trending topics",
+    "Icon": "view-list-details",
+    "Id": "org.kde.timeline.trends",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Trends",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

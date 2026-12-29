@@ -1,0 +1,16 @@
+{
+  "KPackageStructure": "Plasma/LookAndFeel",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Testbed Backstage"
+      }
+    ],
+    "Description": "A clinical underground test facility: white panels, signage pictograms and two linked openings.",
+    "Id": "org.kde.testbed.backstage.desktop",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Testbed Backstage",
+    "Version": "1.0"
+  },
+  "X-Plasma-APIVersion": "2"
+}

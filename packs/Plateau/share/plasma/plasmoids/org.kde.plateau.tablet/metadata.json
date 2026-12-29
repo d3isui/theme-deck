@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Tablet"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "An ancient tablet: a compass, the time, a contour map with three waypoints and a wheel for the processor.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.plateau.tablet",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Tablet",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

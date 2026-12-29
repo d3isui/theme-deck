@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{ "Name": "Liquid" }],
+    "Category": "Multimedia",
+    "Description": "Now playing from any MPRIS player, over rolling liquid waves",
+    "Icon": "media-playback-start",
+    "Id": "org.kde.liquid.nowplaying",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Liquid Now Playing",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

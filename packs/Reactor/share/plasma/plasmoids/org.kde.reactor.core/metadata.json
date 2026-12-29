@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Core"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A glowing green core feeding four tubes, each filled as high as processor, memory, graphics load and video memory.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.reactor.core",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Core",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

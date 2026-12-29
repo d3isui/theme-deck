@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Thought"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A painted harbour in thick oil daubs beside a log of the voices in your head, each reporting a reading in its own colour, under the time.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.precinct.thought",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Thought",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{ "Name": "Storm" }],
+    "Category": "System Information",
+    "Description": "An emerald vortex that spins faster with the processor, with worlds orbiting the core for memory, the graphics card, video memory and disk",
+    "Icon": "weather-storm",
+    "Id": "org.kde.vortex.storm",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Storm",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

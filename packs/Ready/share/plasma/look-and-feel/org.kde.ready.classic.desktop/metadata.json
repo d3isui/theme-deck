@@ -1,0 +1,16 @@
+{
+  "KPackageStructure": "Plasma/LookAndFeel",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Ready Classic"
+      }
+    ],
+    "Description": "An 8-bit home computer at the READY prompt.",
+    "Id": "org.kde.ready.classic.desktop",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Ready Classic",
+    "Version": "1.0"
+  },
+  "X-Plasma-APIVersion": "2"
+}

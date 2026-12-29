@@ -1,0 +1,16 @@
+{
+  "KPackageStructure": "Plasma/LookAndFeel",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Cutout Lagoon"
+      }
+    ],
+    "Description": "Shapes cut from painted paper.",
+    "Id": "org.kde.cutout.lagoon.desktop",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Cutout Lagoon",
+    "Version": "1.0"
+  },
+  "X-Plasma-APIVersion": "2"
+}

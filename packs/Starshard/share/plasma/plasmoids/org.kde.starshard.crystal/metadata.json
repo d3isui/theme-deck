@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{ "Name": "Crystal" }],
+    "Category": "System Information",
+    "Description": "A crystal star whose eight points light up cyan and pink with the readings, beside the time in bevelled chrome",
+    "Icon": "starred",
+    "Id": "org.kde.starshard.crystal",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Crystal",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

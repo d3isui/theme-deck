@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{ "Name": "Scanner" }],
+    "Category": "System Information",
+    "Description": "An alien lab monitor scanning this puny machine: a sweeping beam, readings for the processor, memory, graphics and video memory, and a tube of goo that fills with memory",
+    "Icon": "network-wireless",
+    "Id": "org.kde.takeover.scanner",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Scanner",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

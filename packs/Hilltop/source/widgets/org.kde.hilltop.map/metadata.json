@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Map"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "An island map: round hills, drifting clouds, a dotted path whose level dots light with the processor, a walking marker, a chunky clock and sprite counters.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.hilltop.map",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Map",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

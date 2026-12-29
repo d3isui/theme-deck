@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Gambitcrown Board"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A purple-and-gold chessboard whose pieces advance with each reading.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.gambitcrown.board",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Gambitcrown Board",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

@@ -1,0 +1,920 @@
+#!/usr/bin/env bash
+# themes — a small terminal theme deck for the Plasma themes in ~/.local/share/theme-deck/library
+#
+#   themes                       open the menu (↑↓ theme, ←→ light/dark, ⏎ apply, f favourite, r restore, q quit)
+#   themes list                  list themes and variants (★ = current, ♥ = favourite)
+#   themes apply NAME [VARIANT]  switch, e.g.  themes apply orrery night
+#   themes restore               go back to the desktop you had before any of these themes
+#   themes add PATH...           add theme packages (.tar.gz or extracted folders) to the library
+#   themes current               print the current theme
+#   themes fav NAME              add a theme to your favourites (♥), for quick access in the menu and picker
+#   themes unfav NAME            take it out again
+#   themes favs                  list your favourites
+#   themes panels [theme|1|2|keep]  bars: each theme's default, 1 = one all-in-one bar,
+#                                2 = menu bar + app dock, or keep = always keep your own panels
+#   themes style 1|2|theme       the same as  themes panels
+#   themes font                  the current theme's fonts (window titles, clock, widget) and what you changed
+#   themes font list [WORDS]     every font you can pick: the library, other themes', yours and installed ones
+#                                (--sans --serif --display --hand --mono, --themes --library --yours --installed)
+#   themes font title|clock|widget FONT [SIZE] [--bold|--regular]
+#                                swap one, e.g.  themes font clock "Space Grotesk" 14 --bold   (widget size: 120%)
+#   themes font size title|clock|widget N    just the size;   themes font reset [title|clock|widget]
+#   themes font add FILE...      bring your own (.ttf .otf .ttc, a folder, or a .zip)
+#                                (add --theme NAME to set any of these for a theme that isn't on right now)
+#   themes font library on|off   install the deck's font library (~300 families) for every app, or take it out
+#   themes gui                   open the theme picker window (previews, variants, bars, fonts)
+#   themes json                  the library as JSON (used by the picker)
+#
+# Switching always unwinds every installed theme (newest first) before installing the next one, so each
+# theme's own backup points at your original setup and nothing (widgets, fastfetch, fonts…) is left behind.
+set -uo pipefail
+
+DATA="${XDG_DATA_HOME:-$HOME/.local/share}"
+LIB="${THEME_DECK_LIB:-$DATA/theme-deck/library}"
+mkdir -p "$LIB"
+CONFF="${XDG_CONFIG_HOME:-$HOME/.config}/theme-deck.conf"
+PANELS=theme
+# shellcheck disable=SC1090
+[[ -f "$CONFF" ]] && source "$CONFF"
+set_panels() { PANELS=$1; mkdir -p "$(dirname "$CONFF")"; printf 'PANELS=%s\n' "$1" > "$CONFF"; }
+panels_label() {
+  case "$PANELS" in
+    1) echo "all-in-one bar" ;; 2) echo "menu bar + dock" ;; keep) echo "keep mine" ;; *) echo "theme's default" ;;
+  esac
+}
+
+# ---------------------------------------------------------------- favourites
+# One theme key per line, in the order you added them. Kept apart from the bars setting (set_panels rewrites that file),
+# and next to the library, so reinstalling the deck or restoring your desktop leaves them alone.
+FAVF="$DATA/theme-deck/favorites"
+FAVS=()
+load_favs() { FAVS=(); [[ -f "$FAVF" ]] && mapfile -t FAVS < <(grep -v '^[[:space:]]*$' "$FAVF"); }
+is_fav() { local k; for k in "${FAVS[@]}"; do [[ "$k" == "$1" ]] && return 0; done; return 1; }
+save_favs() { mkdir -p "$(dirname "$FAVF")"; if [[ ${#FAVS[@]} -gt 0 ]]; then printf '%s\n' "${FAVS[@]}" > "$FAVF.tmp" && mv "$FAVF.tmp" "$FAVF"; else rm -f "$FAVF"; fi; }
+fav_add() { is_fav "$1" || { FAVS+=("$1"); save_favs; }; }
+fav_del() { local k keep=(); for k in "${FAVS[@]}"; do [[ "$k" == "$1" ]] || keep+=("$k"); done; FAVS=("${keep[@]}"); save_favs; }
+fav_indices() {  # the favourites that are in the library, in the order they were added
+  local k i
+  for k in "${FAVS[@]}"; do for i in "${!T_KEY[@]}"; do [[ "${T_KEY[$i]}" == "$k" ]] && { echo "$i"; break; }; done; done
+}
+
+# ---------------------------------------------------------------- registry
+T_DIR=() T_NAME=() T_KEY=() T_STATE=() T_VARS=() T_LABELS=() T_KIND=()
+
+ini() {  # ini FILE GROUP KEY  -> value (first match)
+  awk -v g="[$2]" -v k="$3" -F= '
+    $0 == g { on = 1; next }  /^\[/ { on = 0 }
+    on && $1 == k { sub(/^[^=]*=/, ""); print; exit }' "$1" 2>/dev/null
+}
+
+load_registry() {
+  T_DIR=() T_NAME=() T_KEY=() T_STATE=() T_VARS=() T_LABELS=() T_KIND=()
+  local d
+  for d in "$LIB"/*/; do
+    d="${d%/}"; [[ -x "$d/install.sh" || -f "$d/install.sh" ]] || continue
+    if [[ -f "$d/theme.env" ]]; then
+      local THEME="" SLUG="" VARIANTS="" labels="" v
+      # shellcheck disable=SC1091
+      eval "$(grep -E "^(THEME|SLUG|VARIANTS|V_[a-z]+_LABEL)=" "$d/theme.env")"
+      for v in $VARIANTS; do local n="V_${v}_LABEL"; labels+="${!n:-$v}|"; done
+      T_DIR+=("$d"); T_NAME+=("$THEME"); T_KEY+=("$SLUG"); T_STATE+=("$SLUG-theme")
+      T_VARS+=("$VARIANTS"); T_LABELS+=("${labels%|}"); T_KIND+=(env)
+    elif [[ -f "$d/share/color-schemes/RisoDither.colors" ]]; then
+      T_DIR+=("$d"); T_NAME+=("Riso Dither"); T_KEY+=(riso); T_STATE+=(riso-dither); T_VARS+=(dark); T_LABELS+=("Dark"); T_KIND+=(legacy)
+    elif [[ -f "$d/share/color-schemes/MaSumi.colors" ]]; then
+      T_DIR+=("$d"); T_NAME+=("Ma"); T_KEY+=(ma); T_STATE+=(ma-theme); T_VARS+=("washi sumi"); T_LABELS+=("Washi (light)|Sumi (dark)"); T_KIND+=(legacy)
+    elif [[ -f "$d/share/color-schemes/Neuromancer.colors" ]]; then
+      T_DIR+=("$d"); T_NAME+=("Neuromancer"); T_KEY+=(neuromancer); T_STATE+=(neuromancer-theme); T_VARS+=(dark); T_LABELS+=("Dark"); T_KIND+=(legacy)
+    fi
+  done
+}
+
+# colour scheme / konsole ids for theme i, variant v
+ids_for() {
+  local i=$1 v=$2 d="${T_DIR[$1]}"
+  if [[ "${T_KIND[$i]}" == env ]]; then
+    local c k
+    c="$(grep -E "^V_${v}_COLORS=" "$d/theme.env" | cut -d"'" -f2)"
+    k="$(grep -E "^V_${v}_KONSOLE=" "$d/theme.env" | cut -d"'" -f2)"
+    echo "$c $k"
+  else
+    case "${T_KEY[$i]}" in
+      riso) echo "RisoDither RisoDither" ;;
+      neuromancer) echo "Neuromancer Neuromancer" ;;
+      ma) [[ $v == sumi ]] && echo "MaSumi MaSumi" || echo "MaWashi MaWashi" ;;
+    esac
+  fi
+}
+
+installed_newest_first() {  # prints indices of installed themes, newest install first
+  local i f
+  for i in "${!T_DIR[@]}"; do
+    f="$DATA/${T_STATE[$i]}/previous.env"
+    [[ -f "$f" ]] && printf '%s %s\n' "$(stat -c %Y "$f" 2>/dev/null || echo 0)" "$i"
+  done | sort -rn | awk '{ print $2 }'
+}
+
+current() {  # -> "i variant" or empty
+  local cs i v
+  cs="$(kreadconfig6 --file kdeglobals --group General --key ColorScheme 2>/dev/null)"
+  for i in $(installed_newest_first); do
+    for v in ${T_VARS[$i]}; do
+      read -r c _ <<< "$(ids_for "$i" "$v")"
+      [[ "$c" == "$cs" ]] && { echo "$i $v"; return; }
+    done
+  done
+}
+
+find_theme() {  # name/slug (case-insensitive, prefix ok) -> index
+  local q="${1,,}" i
+  q="${q// /}"
+  for i in "${!T_DIR[@]}"; do
+    local a="${T_KEY[$i],,}" b="${T_NAME[$i],,}"; b="${b// /}"
+    [[ "$a" == "$q" || "$b" == "$q" ]] && { echo "$i"; return; }
+  done
+  for i in "${!T_DIR[@]}"; do
+    local a="${T_KEY[$i],,}" b="${T_NAME[$i],,}"; b="${b// /}"
+    [[ "$a" == "$q"* || "$b" == "$q"* ]] && { echo "$i"; return; }
+  done
+  for i in "${!T_DIR[@]}"; do
+    local a="${T_KEY[$i],,}" b="${T_NAME[$i],,}"; b="${b// /}"
+    [[ "$a" == *"$q"* || "$b" == *"$q"* ]] && { echo "$i"; return; }
+  done
+  return 1
+}
+
+resolve_variant() {  # i word -> variant (accepts light/dark/day/night/aliases)
+  local i=$1 w="${2,,}" v
+  for v in ${T_VARS[$i]}; do [[ "$v" == "$w" ]] && { echo "$v"; return; }; done
+  if [[ "${T_KIND[$i]}" == env ]]; then
+    local al; al="$(grep -E "^ALIASES=" "${T_DIR[$i]}/theme.env" | cut -d"'" -f2)"
+    for a in $al; do [[ "${a%%=*}" == "$w" ]] && { echo "${a#*=}"; return; }; done
+  fi
+  case "$w" in
+    light|day|dawn|sky|grey|gray|washi) for v in ${T_VARS[$i]}; do echo "$v"; return; done ;;
+    dark|night|midnight|bios|sumi) local last=""; for v in ${T_VARS[$i]}; do last=$v; done; echo "$last"; return ;;
+  esac
+  return 1
+}
+
+# ---------------------------------------------------------------- actions
+say() { printf '  \e[1m%s\e[0m %s\n' "$1" "${2:-}"; }
+
+unwind_all() {
+  local i
+  for i in $(installed_newest_first); do
+    say "↺" "removing ${T_NAME[$i]}…"
+    ( cd "${T_DIR[$i]}" && bash ./uninstall.sh >/dev/null 2>&1 ) || say "!" "${T_NAME[$i]} uninstall reported a problem"
+  done
+}
+
+apply() {  # i variant
+  local i=$1 v=$2 args=()
+  [[ "${T_KIND[$i]}" == env || "${T_KEY[$i]}" == ma ]] && args=("$v")
+  case "$PANELS" in
+    keep) args+=("--no-layout") ;;
+    1|2) args+=("--style" "$PANELS") ;;
+  esac
+  # Theme to theme: when the new theme brings its own bars, the old one leaves its bars up and hands your own panels
+  # straight to the new one, instead of restarting plasmashell to put them back only for them to be swapped out
+  # again a second later. (Themes whose scripts don't know how simply restore as before.)
+  local handoff=""
+  if [[ "$PANELS" != keep ]] && grep -q THEME_DECK_HANDOFF "${T_DIR[$i]}/layout.sh" 2>/dev/null; then
+    handoff="$DATA/theme-deck/handoff-panels.appletsrc"
+    mkdir -p "$(dirname "$handoff")"; rm -f "${handoff:?}"
+    export THEME_DECK_HANDOFF="$handoff"
+  fi
+  unwind_all
+  say "→" "installing ${T_NAME[$i]} · $v"
+  ( cd "${T_DIR[$i]}" && bash ./install.sh "${args[@]}" ) | sed 's/^/  /'
+  unset THEME_DECK_HANDOFF
+  if [[ -n "$handoff" && -s "$handoff" ]]; then
+    # the new theme stopped before it took your panels over: put them back rather than leave the old bars up
+    say "!" "${T_NAME[$i]} didn't take over the panels, so your own are going back"
+    ( cd "${T_DIR[$i]}" && CONF="${XDG_CONFIG_HOME:-$HOME/.config}" bash -c 'source ./layout.sh; _lay_restore "$1"' _ "$handoff" ) >/dev/null 2>&1 || true
+    rm -f "${handoff:?}"
+  fi
+  fonts_apply "$i"   # your own font choices for this theme, if you made any
+}
+
+restore() {
+  local n; n="$(installed_newest_first | wc -l)"
+  if [[ $n -eq 0 ]]; then say "·" "nothing to restore: none of these themes are installed"; return; fi
+  unwind_all
+  rm -f "${WIDGET_FONT:?}"
+  say "✓" "back to your original desktop"
+}
+
+add() {
+  local p tmp top
+  for p in "$@"; do
+    if [[ -d "$p" && -f "$p/install.sh" ]]; then
+      top="$(basename "$(cd "$p" && pwd)")"; rm -rf "${LIB:?}/$top"; cp -r "$p" "$LIB/$top"
+      say "+" "$top"
+    elif [[ -f "$p" && "$p" == *.tar.gz ]]; then
+      tmp="$(mktemp -d)"; tar xzf "$p" -C "$tmp"
+      for top in "$tmp"/*/; do
+        top="${top%/}"
+        [[ -f "$top/install.sh" ]] || continue
+        rm -rf "${LIB:?}/$(basename "$top")"; mv "$top" "$LIB/"; say "+" "$(basename "$top")"
+      done
+      rm -rf "$tmp"
+    else
+      say "!" "skipping $p (not a theme package)"
+    fi
+  done
+  # new themes bring their own fonts: with the font library installed, make those visible to every app too
+  if font_library_on; then font_library_install >/dev/null 2>&1 || true; fi
+}
+
+# ---------------------------------------------------------------- menu
+rgb() { local IFS=,; read -r r g b _ <<< "$1"; printf '%s;%s;%s' "${r:-0}" "${g:-0}" "${b:-0}"; }
+
+preview_lines() {  # i v width -> prints preview block lines
+  local i=$1 v=$2 W=$3 d="${T_DIR[$1]}" cid kid
+  read -r cid kid <<< "$(ids_for "$i" "$v")"
+  local cf="$d/share/color-schemes/$cid.colors" kf="$d/share/konsole/$kid.colorscheme"
+  local bg fg sb st mu acc
+  bg="$(rgb "$(ini "$cf" Colors:Window BackgroundNormal)")"
+  fg="$(rgb "$(ini "$cf" Colors:Window ForegroundNormal)")"
+  mu="$(rgb "$(ini "$cf" Colors:Window ForegroundInactive)")"
+  sb="$(rgb "$(ini "$cf" Colors:Selection BackgroundNormal)")"
+  st="$(rgb "$(ini "$cf" Colors:Selection ForegroundNormal)")"
+  acc="$(rgb "$(ini "$cf" Colors:View DecorationFocus)")"
+  local kb kfg
+  kb="$(rgb "$(ini "$kf" Background Color)")"; kfg="$(rgb "$(ini "$kf" Foreground Color)")"
+  local pad; pad="$(printf '%*s' "$W" '')"
+  line() { printf '\e[48;2;%sm\e[38;2;%sm%s\e[0m\n' "$1" "$2" "$(printf '%-*.*s' "$W" "$W" "$3")"; }
+  line "$bg" "$fg" ""
+  line "$bg" "$fg" "  ${T_NAME[$i]}"
+  local vs=(${T_VARS[$i]}) ls lab="" n
+  IFS='|' read -r -a ls <<< "${T_LABELS[$i]}"
+  for n in "${!vs[@]}"; do [[ "${vs[$n]}" == "$v" ]] && lab="${ls[$n]:-$v}"; done
+  line "$bg" "$mu" "  $lab"
+  line "$bg" "$fg" ""
+  printf '\e[48;2;%sm  \e[48;2;%sm\e[38;2;%sm%s\e[48;2;%sm%s\e[0m\n' "$bg" "$sb" "$st" "$(printf ' %-*s' $((W - 5)) 'Selected item')" "$bg" "  "
+  printf '\e[48;2;%sm\e[38;2;%sm%s\e[0m\n' "$bg" "$fg" "$(printf '   %-*s' $((W - 3)) 'Window text')"
+  printf '\e[48;2;%sm\e[38;2;%sm%s\e[38;2;%sm%s\e[0m\n' "$bg" "$mu" "   Muted text   " "$acc" "$(printf '%-*s' $((W - 16)) '━━━ focus')"
+  line "$bg" "$fg" ""
+  # terminal sample
+  local sw="" k
+  for k in 0 1 2 3 4 5 6 7; do sw+="\e[48;2;$(rgb "$(ini "$kf" "Color$k" Color)")m   "; done
+  local swi=""
+  for k in 0 1 2 3 4 5 6 7; do swi+="\e[48;2;$(rgb "$(ini "$kf" "Color${k}Intense" Color)")m   "; done
+  local c2 c4 c5
+  c2="$(rgb "$(ini "$kf" Color2 Color)")"; c4="$(rgb "$(ini "$kf" Color4 Color)")"; c5="$(rgb "$(ini "$kf" Color5 Color)")"
+  printf '\e[48;2;%sm\e[38;2;%sm%s\e[0m\n' "$kb" "$kfg" "$pad"
+  printf '\e[48;2;%sm \e[38;2;%sm you\e[38;2;%sm ~/music \e[38;2;%sm❯ \e[38;2;%sm%s\e[0m\n' "$kb" "$c2" "$c4" "$c5" "$kfg" "$(printf '%-*s' $((W - 17)) 'ls')"
+  printf "\e[48;2;%sm  $sw\e[48;2;%sm%*s\e[0m\n" "$kb" "$kb" $((W - 26)) ''
+  printf "\e[48;2;%sm  $swi\e[48;2;%sm%*s\e[0m\n" "$kb" "$kb" $((W - 26)) ''
+  printf '\e[48;2;%sm%s\e[0m\n' "$kb" "$pad"
+}
+
+menu() {
+  [[ ${#T_DIR[@]} -eq 0 ]] && { echo "No themes in $LIB yet. Add some:  themes add ~/Downloads/*.tar.gz"; exit 1; }
+  local cur curv
+  read -r cur curv <<< "$(current)"
+  declare -A var
+  local i
+  for i in "${!T_DIR[@]}"; do
+    if [[ "${cur:-x}" == "$i" ]]; then var[$i]="$curv"; else var[$i]="${T_VARS[$i]%% *}"; fi
+  done
+  # rows: your favourites first (in the order you added them), then every theme; "H:…" rows are headings
+  local rows=() pos=0
+  build_rows() {
+    local f
+    rows=()
+    mapfile -t f < <(fav_indices)
+    if [[ ${#f[@]} -gt 0 ]]; then rows+=("H:♥ FAVOURITES" "${f[@]}" "H:ALL THEMES"); fi
+    rows+=("${!T_DIR[@]}")
+  }
+  row_of() {  # theme index [prefer the favourites section 1/0] -> row position
+    local k first=-1
+    for k in "${!rows[@]}"; do
+      [[ "${rows[$k]}" == "$1" ]] || continue
+      [[ $first -lt 0 ]] && first=$k
+      [[ "${2:-1}" == 1 ]] && { echo "$k"; return; }
+    done
+    for k in "${!rows[@]}"; do [[ "${rows[$k]}" == "$1" ]] && first=$k; done   # the last copy: its place in the full list
+    echo "$first"
+  }
+  step() {  # move by ±1, skipping headings
+    local n=${#rows[@]}
+    pos=$(( (pos + $1 + n) % n ))
+    [[ "${rows[$pos]}" == H:* ]] && pos=$(( (pos + $1 + n) % n ))
+  }
+  build_rows
+  if [[ -n "${cur:-}" ]]; then pos=$(row_of "$cur"); else pos=0; [[ "${rows[0]}" == H:* ]] && pos=1; fi
+  tput smcup 2>/dev/null; tput civis 2>/dev/null
+  trap 'tput cnorm 2>/dev/null; tput rmcup 2>/dev/null' EXIT
+  while true; do
+    local sel="${rows[$pos]}"
+    local cols; cols=$(tput cols 2>/dev/null || echo 80)
+    local PW=40; (( cols < 84 )) && PW=$(( cols - 4 ))
+    local out=""
+    out+=$'\e[H\e[2J'
+    out+=$'\n  \e[1mTHEME DECK\e[0m'
+    [[ -n "${cur:-}" ]] && out+="   \e[2mnow: ${T_NAME[$cur]} · $curv\e[0m"
+    out+=$'\n\n'
+    local left=() j vis top nrows=${#rows[@]} lines_
+    lines_=$(tput lines 2>/dev/null || echo 30)
+    vis=$(( lines_ - 7 )); (( vis < 5 )) && vis=5
+    top=0
+    if (( nrows > vis )); then
+      top=$(( pos - vis / 2 )); (( top < 0 )) && top=0
+      (( top > nrows - vis )) && top=$(( nrows - vis ))
+    fi
+    for (( j = top; j < nrows && j < top + vis; j++ )); do
+      local r="${rows[$j]}"
+      if [[ "$r" == H:* ]]; then left+=("\e[2m  ${r#H:}\e[0m"); continue; fi
+      local mark="  " name="${T_NAME[$r]}" vtags="" v heart=" "
+      [[ "${cur:-x}" == "$r" ]] && mark="★ "
+      is_fav "${T_KEY[$r]}" && heart="♥"
+      for v in ${T_VARS[$r]}; do
+        if [[ "$v" == "${var[$r]}" ]]; then vtags+="\e[7m $v \e[0m "; else vtags+="\e[2m $v \e[0m "; fi
+      done
+      if (( j == pos )); then left+=("\e[1m▸ $mark$(printf '%-14s' "$name")\e[0m$heart $vtags"); else left+=("  $mark$(printf '%-14s' "$name")$heart $vtags"); fi
+    done
+    (( top > 0 )) && left=("\e[2m  ↑ more\e[0m" "${left[@]}")
+    (( top + vis < nrows )) && left+=("\e[2m  ↓ more\e[0m")
+    mapfile -t prev < <(preview_lines "$sel" "${var[$sel]}" "$PW")
+    if (( cols >= 84 )); then
+      local n=$(( ${#left[@]} > ${#prev[@]} ? ${#left[@]} : ${#prev[@]} ))
+      for (( j = 0; j < n; j++ )); do
+        local l="${left[$j]:-}"
+        local plain; plain="$(printf '%b' "$l" | sed 's/\x1b\[[0-9;]*m//g')"
+        out+="  $l$(printf '%*s' $(( 46 - ${#plain} )) '')${prev[$j]:-}"$'\n'
+      done
+    else
+      for l in "${left[@]}"; do out+="  $l"$'\n'; done
+      out+=$'\n'
+      for l in "${prev[@]}"; do out+="  $l"$'\n'; done
+    fi
+    local pl; pl="$(panels_label)"
+    out+=$'\n  \e[2m↑↓ theme   ←→ light/dark   ⏎ apply   f favourite   p bars: \e[0m'"$pl"$'\e[2m   r restore original   q quit\e[0m\n'
+    printf '%b' "$out"
+    local k; IFS= read -rsn1 k
+    if [[ $k == $'\e' ]]; then read -rsn2 -t 0.05 k2; k+="${k2:-}"; fi
+    case "$k" in
+      $'\e[A'|k) step -1 ;;
+      $'\e[B'|j) step 1 ;;
+      $'\e[C'|$'\e[D'|l|h|$'\t')
+        local vlist=(${T_VARS[$sel]}) idx=0
+        for idx in "${!vlist[@]}"; do [[ "${vlist[$idx]}" == "${var[$sel]}" ]] && break; done
+        var[$sel]="${vlist[$(( (idx + 1) % ${#vlist[@]} ))]}" ;;
+      f|F)   # toggle the selected theme as a favourite; the cursor stays on it
+        local infav=0 hk
+        for (( hk = pos; hk >= 0; hk-- )); do [[ "${rows[$hk]}" == H:* ]] && { [[ "${rows[$hk]}" == "H:♥ FAVOURITES" ]] && infav=1; break; }; done
+        if is_fav "${T_KEY[$sel]}"; then fav_del "${T_KEY[$sel]}"; build_rows; pos=$(row_of "$sel" 0)
+        else fav_add "${T_KEY[$sel]}"; build_rows; pos=$(row_of "$sel" "$infav"); fi ;;
+      ''|$'\n') tput cnorm 2>/dev/null; tput rmcup 2>/dev/null; trap - EXIT
+          echo; apply "$sel" "${var[$sel]}"; return ;;
+      p|P) case "$PANELS" in theme) set_panels 1 ;; 1) set_panels 2 ;; 2) set_panels keep ;; *) set_panels theme ;; esac ;;
+      r|R) tput cnorm 2>/dev/null; tput rmcup 2>/dev/null; trap - EXIT
+          echo; restore; return ;;
+      q|Q|$'\e') return ;;
+    esac
+  done
+}
+
+# ---------------------------------------------------------------- fonts
+# Each theme sets up to three fonts: window titles, the panel clock and its desktop widget. You can swap any of them,
+# per theme, for any font in the deck's library (~200 families), any font another theme brings, a font of your own or
+# anything already installed, and change their sizes. Your choices live in fontprefs/<theme>.env and are put back
+# every time that theme is applied; the current theme changes live.
+FONTLIB="$DATA/theme-deck/fontlib"                  # index.tsv + files/ (copied in by install-deck.sh)
+FONTPREFS="$DATA/theme-deck/fontprefs"
+FONT_LINK="$DATA/fonts/theme-deck-library"          # the library, installed (a link to $FONTLIB/files)
+FONT_THEMES="$DATA/fonts/theme-deck-theme-fonts"    # links to every theme's own fonts, installed with the library
+FONT_YOURS="$DATA/fonts/theme-deck-yours"           # fonts you added with  themes font add
+FONT_PICKED="$DATA/fonts/theme-deck-picked"         # fonts copied in on demand while the library is switched off
+WIDGET_FONT="$DATA/theme-deck/widget-font"          # read by the widgets every few seconds
+D_TITLE="" D_CLOCK_FAM="" D_CLOCK_W=400 D_CLOCK_SIZE="" D_WIDGET_FAM=""
+
+font_have() { fc-list : family 2>/dev/null | tr ',' '\n' | grep -ixF -- "$1" >/dev/null; }   # no -q: pipefail
+shell_js() {
+  if command -v qdbus6 >/dev/null 2>&1; then timeout 20 qdbus6 org.kde.plasmashell /PlasmaShell org.kde.PlasmaShell.evaluateScript "$1"
+  else timeout 20 dbus-send --session --print-reply=literal --dest=org.kde.plasmashell --type=method_call /PlasmaShell \
+         org.kde.PlasmaShell.evaluateScript "string:$1"; fi
+}
+kwin_reload() {
+  if command -v qdbus6 >/dev/null 2>&1; then timeout 20 qdbus6 org.kde.KWin /KWin reconfigure >/dev/null 2>&1 || true
+  else timeout 20 dbus-send --session --dest=org.kde.KWin --type=method_call /KWin org.kde.KWin.reconfigure >/dev/null 2>&1 || true; fi
+}
+
+font_library_on() { [[ -e "$FONT_LINK" ]]; }
+font_library_install() {  # put the library (and every theme's fonts) where fontconfig sees them
+  [[ -f "$FONTLIB/index.tsv" ]] || { echo "the font library isn't here (run install-deck.sh from the Theme Deck folder again)"; return 1; }
+  mkdir -p "$DATA/fonts" "$FONT_THEMES"
+  rm -rf "${FONT_LINK:?}"; ln -s "$FONTLIB/files" "$FONT_LINK" 2>/dev/null || cp -r "$FONTLIB/files" "$FONT_LINK"
+  rm -f "${DATA:?}/theme-deck/.fontlib-off"
+  find "$FONT_THEMES" -mindepth 1 -delete 2>/dev/null
+  local f
+  for f in "$LIB"/*/fonts/*.ttf "$LIB"/*/fonts/*.otf; do
+    [[ -f "$f" ]] && ln -sf "$f" "$FONT_THEMES/$(basename "$(dirname "$(dirname "$f")")")-$(basename "$f")"
+  done
+  fc-cache -f "$DATA/fonts" >/dev/null 2>&1 || true
+}
+font_library_remove() {
+  rm -rf "${FONT_LINK:?}" "${FONT_THEMES:?}"
+  mkdir -p "$DATA/theme-deck"; touch "$DATA/theme-deck/.fontlib-off"   # a reinstall of the deck leaves it off
+  fc-cache -f "$DATA/fonts" >/dev/null 2>&1 || true
+}
+
+# every font you can pick, one per line: family \t category \t source \t themes \t files (;-separated, absolute)
+# source: theme | library | yours | installed
+font_catalog_tsv() {
+  local fam cat src th files out p rel seen=$'\n' parts
+  if [[ -f "$FONTLIB/index.tsv" ]]; then
+    while IFS=$'\t' read -r fam cat src th files; do
+      [[ -z "$fam" || "$fam" == \#* ]] && continue
+      out=""
+      IFS=';' read -r -a parts <<< "$files"
+      for rel in "${parts[@]}"; do
+        if [[ "$src" == theme ]]; then p="$LIB/$rel"; else p="$FONTLIB/files/$rel"; fi
+        [[ -f "$p" ]] && out+="${out:+;}$p"
+      done
+      [[ -n "$out" ]] || continue
+      [[ "$src" == theme ]] && th="${th//,/, }"
+      [[ -z "$th" ]] && th=-
+      printf '%s\t%s\t%s\t%s\t%s\n' "$fam" "$cat" "$src" "$th" "$out"
+      seen+="${fam,,}"$'\n'
+    done < "$FONTLIB/index.tsv"
+  fi
+  if [[ -d "$FONT_YOURS" ]]; then
+    while IFS=$'\t' read -r fam p; do
+      [[ -n "$fam" ]] || continue
+      [[ "$seen" == *$'\n'"${fam,,}"$'\n'* ]] && continue
+      printf '%s\tYours\tyours\t-\t%s\n' "$fam" "$p"; seen+="${fam,,}"$'\n'
+    done < <(find "$FONT_YOURS" -type f \( -iname '*.ttf' -o -iname '*.otf' -o -iname '*.ttc' \) -print0 2>/dev/null |
+             xargs -0 -r fc-scan --format '%{family[0]}\t%{file}\n' 2>/dev/null | sort -u -t$'\t' -k1,1)
+  fi
+  local sp
+  while IFS=$'\t' read -r fam sp p; do
+    [[ -n "$fam" ]] || continue
+    case "$p" in "$FONT_LINK"/*|"$FONT_THEMES"/*|"$FONT_YOURS"/*|"$FONT_PICKED"/*|"$FONTLIB"/*) continue ;; esac
+    [[ "$seen" == *$'\n'"${fam,,}"$'\n'* ]] && continue
+    cat=Installed; [[ "$sp" == 100 ]] && cat=Monospace
+    printf '%s\t%s\tinstalled\t-\t-\n' "$fam" "$cat"; seen+="${fam,,}"$'\n'
+  done < <(fc-list --format '%{family[0]}\t%{spacing}\t%{file}\n' 2>/dev/null | sort -t$'\t' -k1,1 -u)
+}
+font_catalog_json() {
+  local fam cat src th files first=1 fl f parts
+  printf '{"library":%s,"fonts":[' "$(font_library_on && echo true || echo false)"
+  while IFS=$'\t' read -r fam cat src th files; do
+    [[ "$th" == - ]] && th=""; [[ "$files" == - ]] && files=""
+    fl=""; IFS=';' read -r -a parts <<< "$files"
+    for f in "${parts[@]}"; do [[ -n "$f" ]] && fl+="${fl:+,}$(jstr "$f")"; done
+    [[ $first -eq 1 ]] || printf ','; first=0
+    printf '{"f":%s,"c":%s,"s":%s,"t":%s,"p":[%s]}' "$(jstr "$fam")" "$(jstr "$cat")" "$(jstr "$src")" "$(jstr "$th")" "$fl"
+  done < <(font_catalog_tsv)
+  printf ']}\n'
+}
+font_resolve() {  # query -> the one family it names (exact, then prefix, then contains); lists choices when unsure
+  local q="${1,,}" fam hits=() all
+  all="$(font_catalog_tsv | cut -f1)"
+  while IFS= read -r fam; do [[ "${fam,,}" == "$q" ]] && { echo "$fam"; return 0; }; done <<< "$all"
+  while IFS= read -r fam; do [[ -n "$fam" && "${fam,,}" == "$q"* ]] && hits+=("$fam"); done <<< "$all"
+  if [[ ${#hits[@]} -eq 0 ]]; then while IFS= read -r fam; do [[ -n "$fam" && "${fam,,}" == *"$q"* ]] && hits+=("$fam"); done <<< "$all"; fi
+  if [[ ${#hits[@]} -eq 1 ]]; then echo "${hits[0]}"; return 0; fi
+  if [[ ${#hits[@]} -gt 1 ]]; then
+    echo "'$1' could be: $(printf '%s, ' "${hits[@]:0:12}" | sed 's/, $//')$([[ ${#hits[@]} -gt 12 ]] && echo " …")" >&2
+  else echo "no font called '$1' (try: themes font list ${1%% *})" >&2; fi
+  return 1
+}
+font_activate() {  # family -> makes sure fontconfig has it; prints "new" when it had to copy it in
+  local fam=$1 files f d l parts
+  font_have "$fam" && return 0
+  files="$(font_catalog_tsv | awk -F'\t' -v f="$fam" 'tolower($1) == tolower(f) && $5 != "-" { print $5; exit }')"
+  [[ -n "$files" ]] || { echo "  ! $fam isn't installed and isn't in the library" >&2; return 1; }
+  d="$FONT_PICKED/${fam//[^A-Za-z0-9]/}"; mkdir -p "$d"
+  IFS=';' read -r -a parts <<< "$files"
+  for f in "${parts[@]}"; do
+    cp "$f" "$d/"
+    for l in "$(dirname "$f")"/OFL.txt "$(dirname "$f")"/LICENSE.txt; do [[ -f "$l" ]] && cp "$l" "$d/"; done
+  done
+  fc-cache -f "$d" >/dev/null 2>&1 || true
+  echo new
+}
+font_add() {  # your own fonts: .ttf/.otf/.ttc files, folders of them, or .zip archives
+  mkdir -p "$FONT_YOURS"
+  local p n=0 tmp f stamp
+  stamp="$(mktemp)"
+  for p in "$@"; do
+    if [[ -d "$p" ]]; then
+      while IFS= read -r -d '' f; do cp "$f" "$FONT_YOURS/" && n=$((n + 1)); done < <(find "$p" -type f \( -iname '*.ttf' -o -iname '*.otf' -o -iname '*.ttc' \) -print0)
+    elif [[ "${p,,}" == *.zip ]]; then
+      tmp="$(mktemp -d)"
+      if command -v unzip >/dev/null 2>&1; then unzip -qo "$p" -d "$tmp"
+      elif command -v bsdtar >/dev/null 2>&1; then bsdtar -xf "$p" -C "$tmp"
+      else python3 -c 'import sys, zipfile; zipfile.ZipFile(sys.argv[1]).extractall(sys.argv[2])' "$p" "$tmp"; fi
+      while IFS= read -r -d '' f; do cp "$f" "$FONT_YOURS/" && n=$((n + 1)); done < <(find "$tmp" -type f \( -iname '*.ttf' -o -iname '*.otf' -o -iname '*.ttc' \) -print0)
+      rm -rf "${tmp:?}"
+    elif [[ -f "$p" && "${p,,}" =~ \.(ttf|otf|ttc)$ ]]; then cp "$p" "$FONT_YOURS/" && n=$((n + 1))
+    else echo "  ! skipped $p (not a .ttf, .otf, .ttc, .zip or folder)"; fi
+  done
+  fc-cache -f "$FONT_YOURS" >/dev/null 2>&1 || true
+  if [[ $n -gt 0 ]]; then
+    echo "  added $n font file(s): $(find "$FONT_YOURS" -type f -newer "$stamp" -print0 2>/dev/null | xargs -0 -r fc-scan --format '%{family[0]}\n' | sort -u | paste -sd, - | sed 's/,/, /g')"
+  fi
+  rm -f "${stamp:?}"
+  [[ $n -gt 0 ]]
+}
+
+# what theme i sets on its own: D_TITLE (a QFont string, or empty when it keeps yours), D_CLOCK_FAM/W/SIZE, D_WIDGET_FAM.
+# Kept in a small cache (one line per theme, refreshed when the theme's files change), since the picker asks a lot.
+FD_CACHE="$DATA/theme-deck/.fontdefaults"
+declare -A FD=()
+FD_LOADED=0
+font_defaults() {
+  local i=$1 d="${T_DIR[$1]}" m=1 line
+  # stale when the theme changed after the cache was written
+  if [[ -f "$FD_CACHE" && ( "$d/install.sh" -nt "$FD_CACHE" || "$d/theme.env" -nt "$FD_CACHE" ) ]]; then m=0; fi
+  if [[ $FD_LOADED -eq 0 ]]; then
+    FD_LOADED=1
+    if [[ -f "$FD_CACHE" ]]; then while IFS= read -r line; do FD["${line%%$'\x1f'*}"]="${line#*$'\x1f'}"; done < "$FD_CACHE"; fi
+  fi
+  line="${FD[$d]:-}"
+  if [[ -n "$line" && "${line%%$'\x1f'*}" == "$m" ]]; then
+    IFS=$'\x1f' read -r _ D_TITLE D_CLOCK_FAM D_CLOCK_W D_CLOCK_SIZE D_WIDGET_FAM <<< "$line"
+    return 0
+  fi
+  font_defaults_read "$i"
+  FD[$d]="$m"$'\x1f'"$D_TITLE"$'\x1f'"$D_CLOCK_FAM"$'\x1f'"$D_CLOCK_W"$'\x1f'"$D_CLOCK_SIZE"$'\x1f'"$D_WIDGET_FAM"
+  mkdir -p "$(dirname "$FD_CACHE")"
+  { local k; for k in "${!FD[@]}"; do printf '%s\x1f%s\n' "$k" "${FD[$k]}"; done; } > "$FD_CACHE.tmp" 2>/dev/null && mv "$FD_CACHE.tmp" "$FD_CACHE"
+}
+font_defaults_read() {
+  local i=$1 d="${T_DIR[$1]}" js
+  D_TITLE=""; D_CLOCK_FAM=""; D_CLOCK_W=400; D_CLOCK_SIZE=""; D_WIDGET_FAM=""
+  [[ -f "$d/theme.env" ]] && D_TITLE="$(grep -E "^WM_FONT=" "$d/theme.env" | cut -d"'" -f2)"
+  js="$(cat "$d"/*.js "$d"/layout*.sh "$d"/install.sh 2>/dev/null)"
+  D_CLOCK_FAM="$(grep -oE '"fontFamily"[: ]+"[^"]+"' <<< "$js" | head -1 | sed -E 's/.*"([^"]+)"$/\1/')"
+  D_CLOCK_W="$(grep -oE '"fontWeight"[: ]+[0-9]+' <<< "$js" | head -1 | grep -oE '[0-9]+$')"; D_CLOCK_W="${D_CLOCK_W:-400}"
+  D_CLOCK_SIZE="$(grep -oE '"fontSize"[: ]+[0-9]+' <<< "$js" | head -1 | grep -oE '[0-9]+$')"
+  D_WIDGET_FAM="$(grep -rhoE 'property string face: "[^"]+"' "$d"/share/plasma/plasmoids 2>/dev/null | head -1 | cut -d'"' -f2)"
+}
+font_title_base() {  # i -> TITLE_BASE: the title font theme i would leave you with (its own, or the one you had before)
+  local i=$1 prev
+  font_defaults "$i"
+  if [[ -n "$D_TITLE" ]]; then TITLE_BASE="$D_TITLE"; return; fi
+  prev="$(grep -E '^PREV_WMFONT=' "$DATA/${T_STATE[$i]}/previous.env" 2>/dev/null | head -1 | cut -d= -f2- | sed "s/^'//; s/'$//")"
+  if [[ -z "$prev" ]]; then
+    [[ -n "${MY_TITLE_FONT+x}" ]] || MY_TITLE_FONT="$(kreadconfig6 --file kdeglobals --group WM --key activeFont 2>/dev/null)"
+    prev="$MY_TITLE_FONT"
+  fi
+  TITLE_BASE="${prev:-Noto Sans,10,-1,5,700,0,0,0,0,0,0,0,0,0,0,1}"
+}
+TITLE_BASE=""
+pf_load() {  # theme key -> P_* (empty = the theme's own)
+  P_TITLE_FAMILY="" P_TITLE_SIZE="" P_TITLE_BOLD="" P_CLOCK_FAMILY="" P_CLOCK_SIZE="" P_CLOCK_BOLD="" P_WIDGET_FAMILY="" P_WIDGET_SCALE=""
+  # shellcheck disable=SC1090
+  [[ -f "$FONTPREFS/$1.env" ]] && source "$FONTPREFS/$1.env"
+  return 0
+}
+pf_save() {
+  local key=$1 k n out=""
+  mkdir -p "$FONTPREFS"
+  for k in TITLE_FAMILY TITLE_SIZE TITLE_BOLD CLOCK_FAMILY CLOCK_SIZE CLOCK_BOLD WIDGET_FAMILY WIDGET_SCALE; do
+    n="P_$k"; [[ -n "${!n}" ]] && out+="$(printf 'P_%s=%q' "$k" "${!n}")"$'\n'
+  done
+  if [[ -n "$out" ]]; then printf '%s' "$out" > "$FONTPREFS/$key.env"; else rm -f "${FONTPREFS:?}/${key:?}.env"; fi
+}
+font_title_string() {  # base QFont string + your choices -> the QFont string to use
+  local IFS=, f; read -r -a f <<< "$1"
+  [[ ${#f[@]} -ge 10 ]] || f=("${f[0]:-Noto Sans}" "${f[1]:-10}" -1 5 "${f[4]:-400}" 0 0 0 0 0 0 0 0 0 0 1)
+  [[ -n "$P_TITLE_FAMILY" ]] && f[0]="$P_TITLE_FAMILY"
+  [[ -n "$P_TITLE_SIZE" ]] && { f[1]="$P_TITLE_SIZE"; f[2]=-1; }
+  [[ "$P_TITLE_BOLD" == 1 ]] && f[4]=700
+  [[ "$P_TITLE_BOLD" == 0 ]] && f[4]=400
+  echo "${f[*]}"
+}
+proc_started() { local p; p="$(pgrep -x "$1" 2>/dev/null | head -1)"; [[ -n "$p" ]] && stat -c %Y "/proc/$p" 2>/dev/null; }
+plasma_bounce() {  # plasmashell only sees fonts that were installed before it started
+  command -v kquitapp6 >/dev/null 2>&1 || return 0
+  pgrep -x plasmashell >/dev/null 2>&1 || return 0
+  say "·" "restarting the panels so they see the new font"
+  kquitapp6 plasmashell >/dev/null 2>&1 || true
+  if command -v kstart >/dev/null 2>&1; then kstart plasmashell >/dev/null 2>&1 || true; else (setsid plasmashell >/dev/null 2>&1 &); fi
+  sleep 2
+}
+font_newer_than() {  # family program -> true when the family's files arrived after the running program started
+  local t f; t="$(proc_started "$2")"; [[ -n "$t" ]] || return 1
+  f="$(fc-list --format '%{file}\n' ":family=$1" 2>/dev/null | head -1)"; [[ -n "$f" ]] || return 1
+  [[ "$(stat -L -c %Y "$f" 2>/dev/null || echo 0)" -gt "$t" || "$(stat -c %Y "$(dirname "$f")" 2>/dev/null || echo 0)" -gt "$t" ]]
+}
+fonts_apply() {  # i [slot] -> puts your font choices for theme i in place (it must be the theme that's on now)
+  local i=$1 only="${2:-}" key="${T_KEY[$1]}" bounce=0 n tf
+  tell() { [[ -z "$only" || "$only" == "$1" ]] && say "·" "$2"; return 0; }
+  pf_load "$key"; font_defaults "$i"
+  # window titles
+  if [[ -n "$P_TITLE_FAMILY$P_TITLE_SIZE$P_TITLE_BOLD" || -f "$FONTPREFS/.$key.title-was-set" ]]; then
+    [[ -n "$P_TITLE_FAMILY" ]] && font_activate "$P_TITLE_FAMILY" >/dev/null
+    font_title_base "$i"; tf="$(font_title_string "$TITLE_BASE")"
+    kwriteconfig6 --file kdeglobals --group WM --key activeFont "$tf"; kwin_reload
+    mkdir -p "$FONTPREFS"
+    if [[ -n "$P_TITLE_FAMILY$P_TITLE_SIZE$P_TITLE_BOLD" ]]; then touch "$FONTPREFS/.$key.title-was-set"; else rm -f "${FONTPREFS:?}/.${key:?}.title-was-set"; fi
+    tell title "window titles: ${tf%%,*}, $(cut -d, -f2 <<< "$tf") pt"
+    if [[ -n "$P_TITLE_FAMILY" ]] && font_newer_than "$P_TITLE_FAMILY" kwin_wayland; then say "·" "(new to this session: titles switch to it after your next login)"; fi
+  fi
+  # the panel clock (only when the theme's bars are in use; your own panels keep your clock)
+  if [[ "$PANELS" != keep ]]; then
+    local cf="${P_CLOCK_FAMILY:-$D_CLOCK_FAM}" cw="$D_CLOCK_W" cs="${P_CLOCK_SIZE:-$D_CLOCK_SIZE}" fj
+    [[ "$P_CLOCK_BOLD" == 1 ]] && cw=700; [[ "$P_CLOCK_BOLD" == 0 ]] && cw=400
+    if [[ -n "$cf" ]]; then
+      if [[ -n "$P_CLOCK_FAMILY" ]]; then n="$(font_activate "$P_CLOCK_FAMILY")"; [[ "$n" == new ]] && bounce=1; font_newer_than "$P_CLOCK_FAMILY" plasmashell && bounce=1; fi
+      fj="${cf//\\/\\\\}"; fj="${fj//\"/\\\"}"
+      shell_js "panels().forEach(function (p) { p.widgets(\"org.kde.plasma.digitalclock\").forEach(function (w) { w.currentConfigGroup = [\"Appearance\"]; w.writeConfig(\"autoFontAndSize\", false); w.writeConfig(\"fontFamily\", \"$fj\"); w.writeConfig(\"fontWeight\", $cw); w.writeConfig(\"fontStyleName\", \"\"); ${cs:+w.writeConfig(\"fontSize\", $cs);} }); });" >/dev/null 2>&1 || true
+      [[ -n "$P_CLOCK_FAMILY$P_CLOCK_SIZE$P_CLOCK_BOLD" || "$only" == clock ]] && tell clock "clock: $cf${cs:+, $cs pt}"
+    fi
+  fi
+  # the desktop widget
+  if [[ -n "$P_WIDGET_FAMILY$P_WIDGET_SCALE" ]]; then
+    if [[ -n "$P_WIDGET_FAMILY" ]]; then n="$(font_activate "$P_WIDGET_FAMILY")"; [[ "$n" == new ]] && bounce=1; font_newer_than "$P_WIDGET_FAMILY" plasmashell && bounce=1; fi
+    mkdir -p "$(dirname "$WIDGET_FONT")"
+    printf 'face=%s\nscale=%s\n' "$P_WIDGET_FAMILY" "$(awk -v s="${P_WIDGET_SCALE:-100}" 'BEGIN { printf "%.2f", s / 100 }')" > "$WIDGET_FONT"
+    tell widget "widget: ${P_WIDGET_FAMILY:-its own font}${P_WIDGET_SCALE:+, ${P_WIDGET_SCALE}%}"
+  else
+    rm -f "${WIDGET_FONT:?}"
+  fi
+  [[ $bounce -eq 1 ]] && plasma_bounce
+  return 0
+}
+font_show() {  # i -> what theme i uses, and what you changed
+  local i=$1 key="${T_KEY[$1]}" tf cw
+  pf_load "$key"
+  font_title_base "$i"; tf="$(font_title_string "$TITLE_BASE")"
+  printf '  \e[1m%s\e[0m fonts%s\n' "${T_NAME[$i]}" "$([[ -f "$FONTPREFS/$key.env" ]] && echo "   (★ = your choice)")"
+  printf '  %-15s %s%s, %s pt%s\n' "window titles" "$([[ -n "$P_TITLE_FAMILY$P_TITLE_SIZE$P_TITLE_BOLD" ]] && echo "★ ")" "${tf%%,*}" "$(cut -d, -f2 <<< "$tf")" "$([[ -z "$D_TITLE" && -z "$P_TITLE_FAMILY" ]] && echo "   (the theme keeps yours)")"
+  cw="$D_CLOCK_W"; [[ "$P_CLOCK_BOLD" == 1 ]] && cw=700; [[ "$P_CLOCK_BOLD" == 0 ]] && cw=400
+  printf '  %-15s %s%s, %s pt, weight %s\n' "clock" "$([[ -n "$P_CLOCK_FAMILY$P_CLOCK_SIZE$P_CLOCK_BOLD" ]] && echo "★ ")" "${P_CLOCK_FAMILY:-${D_CLOCK_FAM:-your own}}" "${P_CLOCK_SIZE:-${D_CLOCK_SIZE:-auto}}" "$cw"
+  printf '  %-15s %s%s, %s%%\n' "widget" "$([[ -n "$P_WIDGET_FAMILY$P_WIDGET_SCALE" ]] && echo "★ ")" "${P_WIDGET_FAMILY:-${D_WIDGET_FAM:-its own fonts}}" "${P_WIDGET_SCALE:-100}"
+}
+font_list() {  # [words…] [--sans --serif --display --hand --mono --themes --library --yours --installed]
+  local want_c="" want_s="" words=() a q
+  for a in "$@"; do
+    case "$a" in
+      --sans) want_c=Sans ;; --serif) want_c=Serif ;; --display) want_c=Display ;; --hand*|--script) want_c=Handwriting ;; --mono*) want_c=Monospace ;;
+      --theme*) want_s=theme ;; --lib*) want_s=library ;; --yours|--own|--mine) want_s=yours ;; --installed|--system) want_s=installed ;;
+      *) words+=("$a") ;;
+    esac
+  done
+  q="${words[*]:-}"; q="${q,,}"
+  font_catalog_tsv | awk -F'\t' -v q="$q" -v c="$want_c" -v s="$want_s" '
+    (q == "" || index(tolower($1), q)) && (c == "" || $2 == c) && (s == "" || $3 == s) {
+      where = ($3 == "theme") ? "from " $4 : ($3 == "library") ? "library" : ($3 == "yours") ? "yours" : "installed"
+      printf "  %-30s %-12s %s\n", $1, $2, where; n++ }
+    END { if (!n) print "  nothing matches"; else printf "\n  %d fonts\n", n }'
+}
+font_cmd() {  # themes font …
+  local sub="${1:-show}"; shift || true
+  local ti="" args=() a want_theme=0 cur curv
+  for a in "$@"; do
+    if [[ $want_theme -eq 1 ]]; then ti="$(find_theme "$a")" || { echo "no theme matching '$a'"; exit 1; }; want_theme=0; continue; fi
+    case "$a" in
+      --theme) want_theme=1 ;;
+      --theme=*) ti="$(find_theme "${a#--theme=}")" || { echo "no theme matching '${a#--theme=}'"; exit 1; } ;;
+      *) args+=("$a") ;;
+    esac
+  done
+  read -r cur curv <<< "$(current)"
+  [[ -z "$ti" ]] && ti="${cur:-}"
+  case "$sub" in
+    show|title|clock|widget|reset)
+      [[ -n "$ti" ]] || { echo "no theme is on right now; say which, e.g.  themes font $sub … --theme orrery"; exit 1; } ;;
+  esac
+  case "$sub" in
+    show) font_show "$ti" ;;
+    list|ls) font_list "${args[@]}" ;;
+    catalog) font_catalog_json ;;
+    add) [[ ${#args[@]} -gt 0 ]] || { echo "usage: themes font add FILE|FOLDER|ZIP..."; exit 1; }; font_add "${args[@]}" ;;
+    library)
+      case "${args[0]:-status}" in
+        on) font_library_install && say "✓" "font library installed ($(grep -vc '^#' "$FONTLIB/index.tsv") families); apps that are open see it after they restart" ;;
+        off) font_library_remove; say "✓" "font library uninstalled (it stays in the deck: fonts you pick are copied in one at a time)" ;;
+        *) if font_library_on; then echo "font library: on ($FONT_LINK)"; else echo "font library: off (themes font library on)"; fi ;;
+      esac ;;
+    title|clock|widget)
+      local slot="${sub^^}" fam="" size="" bold="" words=() nf
+      for a in "${args[@]}"; do
+        case "$a" in
+          --bold) bold=1 ;;
+          --regular|--normal) bold=0 ;;
+          [0-9]*%) size="${a%\%}" ;;
+          [0-9]|[0-9][0-9]|[0-9][0-9][0-9]) size="$a" ;;
+          *) words+=("$a") ;;
+        esac
+      done
+      fam="${words[*]:-}"
+      pf_load "${T_KEY[$ti]}"
+      if [[ -n "$fam" ]]; then
+        case "${fam,,}" in default|theme|reset|own) fam="-" ;; *) fam="$(font_resolve "$fam")" || exit 1 ;; esac
+      fi
+      nf="P_${slot}_FAMILY"
+      if [[ "$fam" == "-" ]]; then printf -v "$nf" '%s' ""; elif [[ -n "$fam" ]]; then printf -v "$nf" '%s' "$fam"; fi
+      if [[ -n "$size" ]]; then
+        if [[ $slot == WIDGET ]]; then
+          { [[ "$size" =~ ^[0-9]+$ ]] && (( size >= 60 && size <= 200 )); } || { echo "the widget's size is a percentage, 60–200 (e.g. 120%)"; exit 1; }
+          P_WIDGET_SCALE="$size"; [[ $size == 100 ]] && P_WIDGET_SCALE=""
+        else
+          { [[ "$size" =~ ^[0-9]+$ ]] && (( size >= 6 && size <= 72 )); } || { echo "font sizes are in points, 6–72"; exit 1; }
+          printf -v "P_${slot}_SIZE" '%s' "$size"
+        fi
+      fi
+      [[ -n "$bold" && $slot != WIDGET ]] && printf -v "P_${slot}_BOLD" '%s' "$bold"
+      if [[ -z "$fam$size$bold" ]]; then font_show "$ti"; return 0; fi
+      pf_save "${T_KEY[$ti]}"
+      if [[ "$ti" == "${cur:-x}" ]]; then fonts_apply "$ti" "$sub"; else say "✓" "saved for ${T_NAME[$ti]}: used whenever you apply it"; fi ;;
+    size)
+      [[ ${#args[@]} -ge 2 ]] || { echo "usage: themes font size title|clock N   or   themes font size widget N%"; exit 1; }
+      font_cmd "${args[0]}" "${args[@]:1}" ${ti:+--theme "${T_KEY[$ti]}"} ;;
+    reset)
+      pf_load "${T_KEY[$ti]}"
+      case "${args[0]:-all}" in
+        title) P_TITLE_FAMILY="" P_TITLE_SIZE="" P_TITLE_BOLD="" ;;
+        clock) P_CLOCK_FAMILY="" P_CLOCK_SIZE="" P_CLOCK_BOLD="" ;;
+        widget) P_WIDGET_FAMILY="" P_WIDGET_SCALE="" ;;
+        all) P_TITLE_FAMILY="" P_TITLE_SIZE="" P_TITLE_BOLD="" P_CLOCK_FAMILY="" P_CLOCK_SIZE="" P_CLOCK_BOLD="" P_WIDGET_FAMILY="" P_WIDGET_SCALE="" ;;
+        *) echo "usage: themes font reset [title|clock|widget]"; exit 1 ;;
+      esac
+      pf_save "${T_KEY[$ti]}"
+      say "✓" "${T_NAME[$ti]}: back to the theme's own $([[ "${args[0]:-all}" == all ]] && echo fonts || echo "${args[0]} font")"
+      if [[ "$ti" == "${cur:-x}" ]]; then fonts_apply "$ti" "${args[0]:-all}" >/dev/null; fi ;;
+    *) echo "themes font: show | list [words] [--serif…] | title|clock|widget FONT [SIZE] [--bold|--regular] | size SLOT N | reset [slot] | add FILE… | library on|off"
+       echo "            (add --theme NAME to set fonts for a theme that isn't on right now)"; exit 1 ;;
+  esac
+}
+FJ=""
+font_json_for() {  # i -> FJ: the "fontPrefs" and "fontDefaults" fields of one theme, for the picker (no subshells)
+  local i=$1 f o="" k n
+  pf_load "${T_KEY[$i]}"
+  font_title_base "$i"
+  IFS=, read -r -a f <<< "$TITLE_BASE"
+  o+='"fontPrefs":{'
+  for k in titleFamily:P_TITLE_FAMILY titleSize:P_TITLE_SIZE titleBold:P_TITLE_BOLD clockFamily:P_CLOCK_FAMILY clockSize:P_CLOCK_SIZE \
+           clockBold:P_CLOCK_BOLD widgetFamily:P_WIDGET_FAMILY widgetScale:P_WIDGET_SCALE; do
+    n="${k#*:}"; js "${!n}"; o+="\"${k%%:*}\":$J,"
+  done
+  o="${o%,}},\"fontDefaults\":{"
+  js "${f[0]:-}"; o+="\"titleFamily\":$J,"; js "${f[1]:-10}"; o+="\"titleSize\":$J,"; js "${f[4]:-400}"; o+="\"titleWeight\":$J,"
+  if [[ -n "$D_TITLE" ]]; then o+="\"titleOwn\":true,"; else o+="\"titleOwn\":false,"; fi
+  js "$D_CLOCK_FAM"; o+="\"clockFamily\":$J,"; js "${D_CLOCK_SIZE:-}"; o+="\"clockSize\":$J,"; js "$D_CLOCK_W"; o+="\"clockWeight\":$J,"
+  js "$D_WIDGET_FAM"; o+="\"widgetFamily\":$J},"
+  FJ="$o"
+}
+
+# ---------------------------------------------------------------- json + gui
+jstr() { local s=$1; s=${s//\\/\\\\}; s=${s//\"/\\\"}; s=${s//$'\t'/ }; s=${s//$'\n'/ }; printf '"%s"' "$s"; }
+blurb() {  # the theme's one-paragraph description from its README, markdown stripped
+  [[ -f "$1/README.md" ]] || return 0
+  awk '/^#/ { next } NF { p = p (p ? " " : "") $0; next } p { print p; done = 1; exit } END { if (p && !done) print p }' "$1/README.md" \
+    | sed -e 's/\*\*//g' -e 's/ No logos or names, just the vibe\.//'
+}
+# JSON helpers without subshells (the picker reads `themes json` after every change, so this has to be quick)
+J=""
+js() { local s=$1; s=${s//\\/\\\\}; s=${s//\"/\\\"}; s=${s//$'\t'/ }; s=${s//$'\n'/ }; J="\"$s\""; }   # -> $J
+declare -A ENV=()
+read_env() {  # file -> ENV[KEY]=value for every KEY='value' line (no subshells)
+  ENV=()
+  [[ -f "$1" ]] || return 0
+  local line k v
+  while IFS= read -r line; do
+    [[ "$line" =~ ^(export\ )?([A-Za-z_][A-Za-z0-9_]*)=(.*)$ ]] || continue
+    k="${BASH_REMATCH[2]}"; v="${BASH_REMATCH[3]}"
+    if [[ "$v" == \'*\' ]]; then v="${v:1:${#v}-2}"; elif [[ "$v" == \"*\" ]]; then v="${v:1:${#v}-2}"; fi
+    ENV[$k]="$v"
+  done < "$1"
+}
+declare -A TG_SRC=() TG_MOOD=() TG_COL=()
+load_tags() {  # tags.tsv (installed by install-deck.sh): folder -> inspired-by, moods, colours, for the picker's filters
+  local f="$DATA/theme-deck/tags.tsv" d s m c
+  [[ -f "$f" ]] || return 0
+  while IFS=$'\t' read -r d s m c; do [[ -z "$d" || "$d" == \#* ]] && continue; TG_SRC[$d]="$s"; TG_MOOD[$d]="$m"; TG_COL[$d]="$c"; done < "$f"
+}
+jlist() {  # "a,b,c" -> J='["a","b","c"]'
+  local IFS=',' x o=""; for x in $1; do o+="${o:+,}\"$x\""; done; J="[$o]"
+}
+json() {
+  local PREV="$DATA/theme-deck/previews" i v first=1 cur curv out="" a b c
+  load_tags
+  read -r cur curv <<< "$(current)"
+  local fl_="" fk
+  for fk in "${FAVS[@]}"; do js "$fk"; fl_+="${fl_:+,}$J"; done
+  js "$PANELS"; a="$J"; js "$PREV"; b="$J"; js "${curv:-}"; c="$J"
+  out+="{\"panels\":$a,\"previews\":$b,\"favorites\":[$fl_],\"current\":{\"index\":${cur:--1},\"variant\":$c},\"themes\":["
+  for i in "${!T_DIR[@]}"; do
+    local d="${T_DIR[$i]}" base dv="" ds="1" labels k=0 icon="" ki="" wmf="" ckf="" ckw="" fl="" ff
+    base="${d##*/}"
+    read_env "$d/theme.env"
+    if [[ -f "$d/theme.env" ]]; then
+      dv="${ENV[DEFAULT]:-}"; ds="${ENV[LAYOUT_STYLE_DEFAULT]:-1}"; ki="${ENV[KICKOFF_ICON]:-}"
+      wmf="${ENV[WM_FONT]:-}"; ckf="${ENV[CLOCK_FONT]:-}"; ckw="${ENV[CLOCK_WEIGHT]:-}"
+    else
+      ckf="$(grep -E "^export CLOCK_FONT=" "$d/install.sh" 2>/dev/null | head -1 | cut -d"'" -f2)"
+    fi
+    [[ -z "$dv" ]] && dv="${T_VARS[$i]%% *}"
+    if [[ -n "$ki" && -f "$d/$ki" ]]; then icon="$d/$ki"; else for icon in "$d"/assets/*launcher*.svg ""; do [[ -z "$icon" || -f "$icon" ]] && break; done; fi
+    # fonts, for the picker's font preview: the files the theme ships and what it sets them for
+    for ff in "$d"/fonts/*.ttf "$d"/fonts/*.otf "$d"/fonts/*.TTF "$d"/fonts/*.OTF; do
+      [[ -f "$ff" ]] || continue
+      js "$ff"; fl+="${fl:+,}$J"
+    done
+    [[ $first -eq 1 ]] || out+=","; first=0
+    local isf=false; is_fav "${T_KEY[$i]}" && isf=true
+    font_json_for "$i"; out+="{$FJ"
+    js "${T_NAME[$i]}"; a="$J"; js "${T_KEY[$i]}"; b="$J"; js "$base"; c="$J"
+    out+="\"index\":$i,\"name\":$a,\"key\":$b,\"favorite\":$isf,\"dir\":$c,"
+    js "$icon"; a="$J"; js "$(blurb "$d")"; b="$J"; js "$dv"; c="$J"
+    out+="\"icon\":$a,\"blurb\":$b,\"defaultVariant\":$c,"
+    js "${TG_SRC[$base]:-Originals}"; a="$J"; jlist "${TG_MOOD[$base]:-}"; b="$J"; jlist "${TG_COL[$base]:-}"; c="$J"
+    out+="\"source\":$a,\"moods\":$b,\"colours\":$c,"
+    js "${ds:-1}"; a="$J"; js "$wmf"; b="$J"; js "$ckf"; c="$J"
+    out+="\"defaultStyle\":$a,\"fonts\":[$fl],\"wmFont\":$b,\"clockFont\":$c,"
+    js "${ckw:-400}"; out+="\"clockWeight\":$J,\"variants\":["
+    IFS='|' read -r -a labels <<< "${T_LABELS[$i]}"
+    local vf=1
+    for v in ${T_VARS[$i]}; do
+      local solid="${ENV[V_${v}_SOLID]:-}" img="" card="" meta="null"
+      for img in "$PREV/${base}_${v}.jpg" "$PREV/${base}.jpg" ""; do [[ -z "$img" || -f "$img" ]] && break; done
+      if [[ -f "$PREV/${base}_${v}_title.png" && -f "$PREV/${base}_${v}_title.json" ]]; then
+        card="$PREV/${base}_${v}_title.png"; meta="$(< "$PREV/${base}_${v}_title.json")"; meta="${meta//$'\n'/}"; [[ -n "$meta" ]] || meta="null"
+      fi
+      [[ $vf -eq 1 ]] || out+=","; vf=0
+      js "$v"; a="$J"; js "${labels[$k]:-$v}"; b="$J"; js "$solid"; c="$J"
+      out+="{\"id\":$a,\"label\":$b,\"solid\":$c,"
+      local big=""; [[ -f "$PREV/${base}_${v}_big.jpg" ]] && big="$PREV/${base}_${v}_big.jpg"
+      js "$img"; a="$J"; js "$card"; b="$J"; js "$big"; c="$J"
+      out+="\"preview\":$a,\"card\":$b,\"big\":$c,\"cardMeta\":$meta}"
+      k=$((k + 1))
+    done
+    out+="]}"
+  done
+  printf '%s]}\n' "$out"
+}
+gui() {
+  local qmlf="$DATA/theme-deck/gui/Main.qml" rt=""
+  [[ -f "$qmlf" ]] || { echo "the picker isn't installed (run install-deck.sh from the Theme Deck folder again)"; exit 1; }
+  for rt in qml6 /usr/lib/qt6/bin/qml /usr/lib64/qt6/bin/qml /usr/libexec/qt6/qml; do command -v "$rt" >/dev/null 2>&1 && break; rt=""; done
+  [[ -n "$rt" ]] || { echo "needs Qt 6's qml runner (package qt6-declarative), which Plasma normally brings along"; exit 1; }
+  # the picker calls `themes` back, so make sure it can find this very script
+  # look like the rest of Plasma when its Qt Quick style is there
+  if [[ -z "${QT_QUICK_CONTROLS_STYLE:-}" ]]; then
+    for d in /usr/lib/qt6/qml /usr/lib64/qt6/qml /usr/lib/x86_64-linux-gnu/qt6/qml; do
+      [[ -d "$d/org/kde/desktop" ]] && { export QT_QUICK_CONTROLS_STYLE=org.kde.desktop; break; }
+    done
+  fi
+  PATH="$(cd "$(dirname "$0")" && pwd):$PATH" exec "$rt" "$qmlf" >/dev/null 2>&1
+}
+
+# ---------------------------------------------------------------- cli
+load_registry
+load_favs
+list_line() {  # i cur curv -> one line of  themes list  (the ♥ goes at the end, so the name stays the first word)
+  local i=$1 m="  " vl
+  [[ "${2:-x}" == "$i" ]] && m="★ "
+  vl=" ${T_VARS[$i]} "; [[ -n "${3:-}" && "${2:-x}" == "$i" ]] && vl="${vl/ $3 / [$3] }"
+  is_fav "${T_KEY[$i]}" && vl+=" ♥"
+  printf '%s%-14s%s\n' "$m" "${T_NAME[$i]}" "$vl"
+}
+case "${1:-menu}" in
+  menu) menu ;;
+  list)
+    read -r cur curv <<< "$(current)"
+    for i in "${!T_DIR[@]}"; do list_line "$i" "${cur:-}" "${curv:-}"; done ;;
+  fav|unfav)
+    if [[ $# -lt 2 ]]; then [[ $1 == fav ]] && set -- favs || { echo "usage: themes unfav NAME"; exit 1; }; fi
+    if [[ $1 == fav || $1 == unfav ]]; then
+      i="$(find_theme "$2")" || { echo "no theme matching '$2' (try: themes list)"; exit 1; }
+      if [[ $1 == fav ]]; then fav_add "${T_KEY[$i]}"; echo "♥ ${T_NAME[$i]} is in your favourites"
+      else fav_del "${T_KEY[$i]}"; echo "  ${T_NAME[$i]} is no longer a favourite"; fi
+      exit 0
+    fi ;&
+  favs)
+    read -r cur curv <<< "$(current)"
+    mapfile -t fi_ < <(fav_indices)
+    [[ ${#fi_[@]} -gt 0 ]] || { echo "No favourites yet. Add one:  themes fav orrery   (or press f in the menu)"; exit 0; }
+    for i in "${fi_[@]}"; do list_line "$i" "${cur:-}" "${curv:-}"; done ;;
+  current) read -r cur curv <<< "$(current)"; [[ -n "${cur:-}" ]] && echo "${T_NAME[$cur]} · $curv" || echo "none" ;;
+  apply)
+    [[ $# -ge 2 ]] || { echo "usage: themes apply NAME [VARIANT]"; exit 1; }
+    i="$(find_theme "$2")" || { echo "no theme matching '$2' (try: themes list)"; exit 1; }
+    v="${T_VARS[$i]%% *}"
+    if [[ "${T_KIND[$i]}" == env ]]; then
+      dv="$(grep -E "^DEFAULT=" "${T_DIR[$i]}/theme.env" | cut -d"'" -f2)"; [[ -n "$dv" ]] && v="$dv"
+    fi
+    if [[ $# -ge 3 ]]; then v="$(resolve_variant "$i" "$3")" || { echo "no variant '$3' for ${T_NAME[$i]} (${T_VARS[$i]})"; exit 1; }; fi
+    apply "$i" "$v" ;;
+  restore) restore ;;
+  font|fonts) shift; font_cmd "$@" ;;
+  panels|style)
+    case "${2:-}" in
+      theme|keep|1|2) set_panels "$2"; echo "bars: $(panels_label) (applies to the next switch)" ;;
+      "") echo "bars: $(panels_label)   (themes panels theme|1|2|keep)" ;;
+      *) echo "usage: themes panels [theme|1|2|keep]"; exit 1 ;;
+    esac ;;
+  add) shift; [[ $# -ge 1 ]] || { echo "usage: themes add PATH..."; exit 1; }; add "$@" ;;
+  json) json ;;
+  gui) gui ;;
+  -h|--help|help) sed -n "2,$(( $(grep -n '^set -uo pipefail' "$0" | cut -d: -f1) - 1 ))p" "$0" | sed 's/^# \{0,1\}//' ;;
+  *) echo "unknown command: $1 (themes --help)"; exit 1 ;;
+esac

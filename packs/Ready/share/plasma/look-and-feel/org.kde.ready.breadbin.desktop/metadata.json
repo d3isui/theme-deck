@@ -1,0 +1,16 @@
+{
+  "KPackageStructure": "Plasma/LookAndFeel",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Ready Breadbin"
+      }
+    ],
+    "Description": "An 8-bit home computer at the READY prompt.",
+    "Id": "org.kde.ready.breadbin.desktop",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Ready Breadbin",
+    "Version": "1.0"
+  },
+  "X-Plasma-APIVersion": "2"
+}

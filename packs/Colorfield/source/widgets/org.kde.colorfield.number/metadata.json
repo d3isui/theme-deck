@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Number"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A small colour-field painting of your processor, memory and disk, with its catalogue label",
+    "Icon": "applications-graphics",
+    "Id": "org.kde.colorfield.number",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Number",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

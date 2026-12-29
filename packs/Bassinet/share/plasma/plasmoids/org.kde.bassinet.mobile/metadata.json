@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Bassinet Mobile"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A crib mobile on stark white with charms hanging lower for each reading.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.bassinet.mobile",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Bassinet Mobile",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

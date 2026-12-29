@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{ "Name": "Constellation" }],
+    "Category": "System Information",
+    "Description": "A coffin full of stars: they light up with processor load, the nebula glows with the graphics card, and memory fills it from the foot",
+    "Icon": "starred",
+    "Id": "org.kde.casket.constellation",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Constellation",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

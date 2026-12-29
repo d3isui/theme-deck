@@ -1,0 +1,16 @@
+{
+  "KPackageStructure": "Plasma/LookAndFeel",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Reactor Crystal"
+      }
+    ],
+    "Description": "The heavy black console with the glowing green core.",
+    "Id": "org.kde.reactor.crystal.desktop",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Reactor Crystal",
+    "Version": "1.0"
+  },
+  "X-Plasma-APIVersion": "2"
+}

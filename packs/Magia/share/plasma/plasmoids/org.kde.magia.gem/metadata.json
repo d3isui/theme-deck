@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{ "Name": "Magia" }],
+    "Category": "System Information",
+    "Description": "A gem that clouds over as your system works harder, and clears when it rests",
+    "Icon": "utilities-system-monitor",
+    "Id": "org.kde.magia.gem",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Gem",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

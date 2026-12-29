@@ -1,0 +1,16 @@
+{
+  "KPackageStructure": "Plasma/LookAndFeel",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Plaza Plaza"
+      }
+    ],
+    "Description": "The slim white console and its calm waiting-room menu.",
+    "Id": "org.kde.plaza.plaza.desktop",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Plaza Plaza",
+    "Version": "1.0"
+  },
+  "X-Plasma-APIVersion": "2"
+}

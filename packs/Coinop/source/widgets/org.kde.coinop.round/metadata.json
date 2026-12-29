@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Round"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "An arcade attract screen: facing yellow lifebars for processor and memory, a round-timer clock, a world map with a flight path, a scoreboard and a blinking INSERT COIN.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.coinop.round",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Round",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

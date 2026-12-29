@@ -1,0 +1,16 @@
+{
+  "KPackageStructure": "Plasma/LookAndFeel",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Swarm Psionic"
+      }
+    ],
+    "Description": "A three-way war at the edge of the galaxy: command consoles, creeping swarm and psionic crystal.",
+    "Id": "org.kde.swarm.psionic.desktop",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Swarm Psionic",
+    "Version": "1.0"
+  },
+  "X-Plasma-APIVersion": "2"
+}

@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Slots"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "The family console: the clock on a gold faceplate over a maroon slot where four cartridges sit as high as processor, memory, graphics load and video memory.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.kotatsu.slots",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Slots",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

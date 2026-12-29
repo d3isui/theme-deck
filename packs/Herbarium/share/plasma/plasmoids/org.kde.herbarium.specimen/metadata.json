@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Specimen Label"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A museum specimen label for your machine; its sprig wilts toward rust as the processor works harder",
+    "Icon": "plasmavault",
+    "Id": "org.kde.herbarium.specimen",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Specimen Label",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

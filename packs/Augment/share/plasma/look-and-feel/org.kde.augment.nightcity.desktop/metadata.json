@@ -1,0 +1,16 @@
+{
+  "KPackageStructure": "Plasma/LookAndFeel",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Augment Nightcity"
+      }
+    ],
+    "Description": "A nano-augmented agent uncovering a conspiracy in a city where it's always night.",
+    "Id": "org.kde.augment.nightcity.desktop",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Augment Nightcity",
+    "Version": "1.0"
+  },
+  "X-Plasma-APIVersion": "2"
+}

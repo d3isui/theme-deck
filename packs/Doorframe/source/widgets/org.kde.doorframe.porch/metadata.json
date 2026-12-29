@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Doorframe Porch"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A cabin doorway framing red buttes, the meters notched into the log frame.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.doorframe.porch",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Doorframe Porch",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

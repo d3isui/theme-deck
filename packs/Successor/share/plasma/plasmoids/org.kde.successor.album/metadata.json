@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Album"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "An old sepia family album: a harbour arrival, a festival street whose lanterns glow with the processor and a frozen lake, each captioned with a reading.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.successor.album",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Album",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

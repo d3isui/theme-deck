@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Composition"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A poster clock: a circle, a square and a triangle that grow with processor, memory and disk use",
+    "Icon": "preferences-desktop-color",
+    "Id": "org.kde.bauhaus.composition",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Composition",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

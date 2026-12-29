@@ -1,0 +1,16 @@
+{
+  "KPackageStructure": "Plasma/LookAndFeel",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Quadrant Arctic"
+      }
+    ],
+    "Description": "The white console with the ring of light, and its bright green menu.",
+    "Id": "org.kde.quadrant.arctic.desktop",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Quadrant Arctic",
+    "Version": "1.0"
+  },
+  "X-Plasma-APIVersion": "2"
+}

@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Map"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "An explorer's map: peaks, a river and a lost city, a dashed route that marches toward a red X as far as the processor is busy, a turning compass rose and a pinned note with the time.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.fortune.map",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Map",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

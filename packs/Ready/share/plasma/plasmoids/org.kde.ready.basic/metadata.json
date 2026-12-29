@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "READY."
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A 40-column BASIC screen that LISTs your system",
+    "Icon": "utilities-terminal",
+    "Id": "org.kde.ready.basic",
+    "License": "CC-BY-SA-4.0",
+    "Name": "READY.",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

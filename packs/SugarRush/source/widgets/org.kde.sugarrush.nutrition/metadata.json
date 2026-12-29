@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{ "Name": "Nutrition Facts" }],
+    "Category": "System Information",
+    "Description": "Your machine as a cereal box's nutrition label: calories, sugar, food colouring (graphics) and the rest",
+    "Icon": "applications-other",
+    "Id": "org.kde.sugarrush.nutrition",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Nutrition Facts",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

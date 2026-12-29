@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Blockfaded Projects"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "Sepia tower blocks rising with each reading and a cassette with the time.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.blockfaded.projects",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Blockfaded Projects",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

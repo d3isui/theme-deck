@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Jar"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "Moss under glass: the clock over a sealed jar where four plants grow as tall as processor, memory, graphics load and video memory.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.terrarium.jar",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Jar",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

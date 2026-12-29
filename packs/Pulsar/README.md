@@ -1,0 +1,23 @@
+# Pulsar, a Plasma 6 theme
+
+A 1979 post-punk debut, as a desktop: cold black, thin white lines, no name and no title, sodium light on empty streets and a drum machine ticking. **Void** is dark (the default) and **Inverse** light — black lines on white.
+
+```sh
+./install.sh             # Void
+./install.sh inverse     # Inverse; run either again to switch
+./install.sh --style 2   # the Mac-style menu bar + dock instead
+./uninstall.sh
+```
+
+- **Bars:** two layouts. **Style 1** (default), one all-in-one bar along the bottom: the launcher, your apps, the tray and the date and clock. **Style 2**: a menu bar along the top (the launcher, the app's menus, the tray and the clock) and an app dock at the bottom. Switch with `./install.sh --style 1` or `--style 2` (Theme Deck: press `p`). Your own panels are saved first and come back with `./uninstall.sh`. `./install.sh --no-layout` keeps your panels and just restyles them. Changes you make to the theme's bars aren't kept after uninstalling.
+- **Windows:** a black title band with one thin pulse line along its foot, flat then spiking every 24 px, the title in IBM Plex Sans Condensed. Buttons are thin hollow rings; the close ring is filled. The top-left corner stays clear for each app's own icon.
+- **Panel and popups:** A tiny pulse line sits at the top-right of popups; the bar has a single hairline along its top. The active app gets a faint wash and a thin mark.
+- **Ridgeline widget:** a cold monochrome oscilloscope with a fine graticule, one bright trace of the processor scrolling across the last few minutes, a dimmer dashed trace for memory, a phosphor dot pulsing on the leading edge, and the time, date, processor, memory, graphics load and video memory used / total (disk and swap if there's no graphics card), load and uptime in small plain type. Its idle motion follows Plasma's animation speed, so setting that to *Instant* holds it still.
+- **Graphics card:** load and video memory come from AMD cards (read from sysfs) and NVIDIA cards (through `nvidia-smi`); if neither is found, those readouts switch to disk and swap.
+- **Launcher icon:** the Application Launcher button gets the theme's own icon; yours comes back when you uninstall. Keep yours with `./install.sh --no-orb`.
+- **Konsole schemes** and a plain title splash.
+- **Background:** no wallpaper images, to keep the download small. The desktop and lock screen get one plain colour that suits it (Void `#080808`, Inverse `#ececea`). Pick any wallpaper you like afterwards; nothing depends on it.
+
+**Fonts:** IBM Plex Sans Condensed (SIL Open Font License, included in `fonts/`) for the clock, the widget and window titles. No other theme in the deck uses it. It's copied to `~/.local/share/fonts` only if you don't already have it, and removed again by `./uninstall.sh`. Skip it with `./install.sh --no-fonts`. Window titles switch to it after your next login.
+
+**Just the vibe:** inspired by a much-loved album cover's look and mood, with no names, titles, logos, photographs, faces or artwork from it.

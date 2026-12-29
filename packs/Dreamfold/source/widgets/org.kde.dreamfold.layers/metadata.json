@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Layers"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "Four nested dream levels with bars for your readings, a city street folding overhead and a small spinning top.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.dreamfold.layers",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Layers",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

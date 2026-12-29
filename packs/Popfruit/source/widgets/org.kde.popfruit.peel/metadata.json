@@ -1,0 +1,18 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Popfruit Peel"
+            }
+        ],
+        "Category": "System Information",
+        "Description": "A grid of four pop-art silkscreen prints, each filling with colour to one reading.",
+        "Icon": "view-statistics",
+        "Id": "org.kde.popfruit.peel",
+        "License": "CC-BY-SA-4.0",
+        "Name": "Popfruit Prints",
+        "Version": "1.0"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Vats"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A seventies lab panel: a sunburst sign with the time, and rusty pipes dripping blue, orange and white gel into vats filled to your readings.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.gelworks.vats",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Vats",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

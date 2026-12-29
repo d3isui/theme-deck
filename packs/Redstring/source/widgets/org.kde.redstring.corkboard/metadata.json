@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Redstring Corkboard"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A detective's corkboard of four evidence cards joined with red string.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.redstring.corkboard",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Redstring Corkboard",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

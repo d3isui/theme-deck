@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{ "Name": "Tracklist" }],
+    "Category": "System Information",
+    "Description": "The back of a soundtrack sleeve: the time in blackletter, a red warning sticker, a tempo that follows the processor, and a tracklist of readings with waveforms",
+    "Icon": "media-playlist-append",
+    "Id": "org.kde.breakcore.tracklist",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Tracklist",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{ "Name": "Mirror" }],
+    "Category": "System Information",
+    "Description": "A perfectly symmetrical armour graphic: the time at the centre between mirrored plates, with readings as paired lime bars growing outward from the middle",
+    "Icon": "object-flip-horizontal",
+    "Id": "org.kde.mirrorplate.mirror",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Mirror",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

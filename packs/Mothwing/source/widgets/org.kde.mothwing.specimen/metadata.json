@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Mothwing Specimen"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A moth pinned in a specimen drawer, its wings shaded by the system's meters.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.mothwing.specimen",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Mothwing Specimen",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

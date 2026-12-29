@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Redsauce Booth"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A checked tablecloth, a candle in a straw bottle and four plates filled to each reading.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.redsauce.booth",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Redsauce Booth",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

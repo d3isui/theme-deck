@@ -1,0 +1,16 @@
+{
+  "KPackageStructure": "Plasma/LookAndFeel",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Ghillie Nvg"
+      }
+    ],
+    "Description": "A special-forces night raid seen through the goggles: phosphor green, compass, reticles and radar.",
+    "Id": "org.kde.ghillie.nvg.desktop",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Ghillie Nvg",
+    "Version": "1.0"
+  },
+  "X-Plasma-APIVersion": "2"
+}

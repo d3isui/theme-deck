@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+<defs>
+<radialGradient id="b" cx="32" cy="40" r="30" gradientUnits="userSpaceOnUse">
+<stop offset="0" stop-color="#7fe0ff"/><stop offset="0.55" stop-color="#1e88d8"/><stop offset="1" stop-color="#0b3f86"/></radialGradient>
+<radialGradient id="g" cx="32" cy="52" r="20" gradientUnits="userSpaceOnUse">
+<stop offset="0" stop-color="#9dff7a" stop-opacity="0.9"/><stop offset="1" stop-color="#3cc43c" stop-opacity="0"/></radialGradient>
+<linearGradient id="h" x1="0" y1="6" x2="0" y2="34" gradientUnits="userSpaceOnUse">
+<stop offset="0" stop-color="#ffffff" stop-opacity="0.95"/><stop offset="1" stop-color="#ffffff" stop-opacity="0.05"/></linearGradient>
+</defs>
+<circle cx="32" cy="32" r="29" fill="url(#b)" stroke="#0a2c5c" stroke-width="2"/>
+<circle cx="32" cy="32" r="29" fill="url(#g)"/>
+<path d="M32 23 C38 23 42 27 42 32 C42 37 38 41 32 41 C26 41 22 37 22 32 C22 27 26 23 32 23 Z" fill="#ffffff" fill-opacity="0.18"/>
+<path d="M26 26 L38 26 L38 38 L26 38 Z" fill="none" stroke="#ffffff" stroke-opacity="0.85" stroke-width="2.4" transform="rotate(45 32 32)"/>
+<ellipse cx="32" cy="19" rx="21" ry="13" fill="url(#h)"/>
+</svg>

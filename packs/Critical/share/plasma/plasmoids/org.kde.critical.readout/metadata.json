@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{ "Name": "HUD Readout" }],
+    "Category": "System Information",
+    "Description": "A command-centre readout: hexagon gauges that fill for the processor, memory, graphics and video memory, a live trace of the processor, and a hazard warning when anything runs critical",
+    "Icon": "dialog-warning",
+    "Id": "org.kde.critical.readout",
+    "License": "CC-BY-SA-4.0",
+    "Name": "HUD Readout",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

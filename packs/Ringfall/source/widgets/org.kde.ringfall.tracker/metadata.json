@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Tracker"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A visor HUD over a ring world: a segmented shield bar for memory, the time, a motion tracker with a contact per busy core, and an ammo counter.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.ringfall.tracker",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Tracker",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

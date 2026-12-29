@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Quicksilver Pour"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A rippling pool of liquid chrome under a red machine-vision readout.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.quicksilver.pour",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Quicksilver Pour",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

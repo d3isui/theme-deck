@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Aurablast Power"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A golden aura on a rocky battlefield under an amber HUD with a climbing power reading.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.aurablast.powerread",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Aurablast Power",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

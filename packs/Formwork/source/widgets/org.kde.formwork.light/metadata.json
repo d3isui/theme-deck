@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Light"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "Tie holes that glow with each core, and a slit of light that crosses the panel through the day",
+    "Icon": "weather-clear",
+    "Id": "org.kde.formwork.light",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Light",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

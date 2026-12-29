@@ -1,0 +1,16 @@
+{
+  "KPackageStructure": "Plasma/LookAndFeel",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Critical Readout"
+      }
+    ],
+    "Description": "Black HUD, orange wireframe, hexagon gauges and hazard triangles.",
+    "Id": "org.kde.critical.readout.desktop",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Critical Readout",
+    "Version": "1.0"
+  },
+  "X-Plasma-APIVersion": "2"
+}

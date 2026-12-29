@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Pasteup Hoarding"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A city wall of freshly pasted posters, one for each of the system's meters.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.pasteup.hoarding",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Pasteup Hoarding",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

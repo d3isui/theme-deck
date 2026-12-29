@@ -1,0 +1,16 @@
+{
+  "KPackageStructure": "Plasma/LookAndFeel",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Fogbound Daytime"
+      }
+    ],
+    "Description": "Yellow fog, black, colour bars and houndstooth.",
+    "Id": "org.kde.fogbound.daytime.desktop",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Fogbound Daytime",
+    "Version": "1.0"
+  },
+  "X-Plasma-APIVersion": "2"
+}

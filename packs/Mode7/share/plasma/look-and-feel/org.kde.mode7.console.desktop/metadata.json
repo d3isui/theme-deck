@@ -1,0 +1,16 @@
+{
+  "KPackageStructure": "Plasma/LookAndFeel",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Mode 7 Console"
+      }
+    ],
+    "Description": "JRPG text boxes and a Mode 7 floor.",
+    "Id": "org.kde.mode7.console.desktop",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Mode 7 Console",
+    "Version": "1.0"
+  },
+  "X-Plasma-APIVersion": "2"
+}

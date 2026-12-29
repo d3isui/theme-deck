@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{ "Name": "Orrery" }],
+    "Category": "Date and Time",
+    "Description": "A painting that keeps time: hour, minute and second planets, with a museum label",
+    "Icon": "preferences-system-time",
+    "Id": "org.kde.orrery.clock",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Orrery Clock",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

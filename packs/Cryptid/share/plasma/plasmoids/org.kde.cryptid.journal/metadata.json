@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{ "Name": "Field Journal" }],
+    "Category": "System Information",
+    "Description": "A page from a monster hunter's field journal: today's entry number, the time in slab capitals, a coded line to crack and anomaly readings for the machine",
+    "Icon": "story-editor",
+    "Id": "org.kde.cryptid.journal",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Field Journal",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

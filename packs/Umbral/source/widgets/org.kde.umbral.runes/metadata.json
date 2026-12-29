@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{ "Name": "Rune Tablet" }],
+    "Category": "System Information",
+    "Description": "A carved stone tablet whose runes glow teal as the readings climb, with black squares drifting up faster as the processor works",
+    "Icon": "draw-cuboid",
+    "Id": "org.kde.umbral.runes",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Rune Tablet",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

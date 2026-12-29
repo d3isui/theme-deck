@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{ "Name": "Roster" }],
+    "Category": "System Information",
+    "Description": "The whole cast in a poster pyramid: the time at the top, then processor, memory, graphics, video memory and disk as lit portrait rings under a beam of light",
+    "Icon": "user-group-properties",
+    "Id": "org.kde.ensemble.roster",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Roster",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

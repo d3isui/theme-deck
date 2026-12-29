@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Bathhouse Railway"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A train over a flooded sea, a glowing bathhouse and a board of wooden tokens.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.bathhouse.railway",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Bathhouse Railway",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

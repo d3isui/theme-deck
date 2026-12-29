@@ -1,0 +1,16 @@
+{
+  "KPackageStructure": "Plasma/LookAndFeel",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Timegate Gate"
+      }
+    ],
+    "Description": "Hopping between eras through swirling blue gates: clockwork, brass and a glowing pendant.",
+    "Id": "org.kde.timegate.gate.desktop",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Timegate Gate",
+    "Version": "1.0"
+  },
+  "X-Plasma-APIVersion": "2"
+}

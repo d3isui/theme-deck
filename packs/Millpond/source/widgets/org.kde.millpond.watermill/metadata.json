@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Millpond Watermill"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A watermill by a black pond whose windows glow with each reading.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.millpond.watermill",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Millpond Watermill",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

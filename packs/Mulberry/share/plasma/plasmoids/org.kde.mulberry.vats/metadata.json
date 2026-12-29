@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Dye Vats"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A silk dye-works: the clock over a twisted thread, and four vats where the dye stands at processor, memory, graphics load and video memory.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.mulberry.vats",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Dye Vats",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

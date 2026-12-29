@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Whiteshirt Window"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A white wall in window light with a greyscale step wedge for each reading.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.whiteshirt.window",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Whiteshirt Window",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

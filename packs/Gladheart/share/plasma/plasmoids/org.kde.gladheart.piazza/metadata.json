@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Gladheart Piazza"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A Tuscan hill town with a passing bicycle and window boxes blooming with each reading.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.gladheart.piazza",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Gladheart Piazza",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

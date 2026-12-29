@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{ "Name": "Graveyard" }],
+    "Category": "System Information",
+    "Description": "A little graveyard on a lime hill: the time on the biggest headstone and a tombstone for each reading that rises with the load",
+    "Icon": "edit-delete",
+    "Id": "org.kde.scythe.graveyard",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Graveyard",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

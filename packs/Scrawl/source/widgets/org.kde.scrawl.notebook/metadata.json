@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Scrawl Notebook"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "Rain on a window and a handwritten notebook of meters in struck-through tallies.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.scrawl.notebook",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Scrawl Notebook",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

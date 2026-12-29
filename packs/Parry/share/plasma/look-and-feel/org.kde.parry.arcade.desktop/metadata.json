@@ -1,0 +1,16 @@
+{
+  "KPackageStructure": "Plasma/LookAndFeel",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Parry Arcade"
+      }
+    ],
+    "Description": "A 2D arcade fighter HUD: steel lifebars, a yellow round timer, combo call-outs and super meters.",
+    "Id": "org.kde.parry.arcade.desktop",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Parry Arcade",
+    "Version": "1.0"
+  },
+  "X-Plasma-APIVersion": "2"
+}

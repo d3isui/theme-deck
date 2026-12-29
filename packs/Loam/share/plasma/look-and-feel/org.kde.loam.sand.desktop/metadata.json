@@ -1,0 +1,16 @@
+{
+  "KPackageStructure": "Plasma/LookAndFeel",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Loam Sand"
+      }
+    ],
+    "Description": "A soil survey: humus, umber and sand, a surveyor's ruler, the horizons and a field notebook.",
+    "Id": "org.kde.loam.sand.desktop",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Loam Sand",
+    "Version": "1.0"
+  },
+  "X-Plasma-APIVersion": "2"
+}

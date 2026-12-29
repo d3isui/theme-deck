@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Knothole Oak"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "An oak's knothole holding a pocket watch, with fence pickets whitewashed to each reading.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.knothole.oak",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Knothole Oak",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

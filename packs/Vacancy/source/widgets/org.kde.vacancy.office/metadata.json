@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Vacancy Office"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A rainy motel office: a stuttering neon sign, a key pegboard and a guest register.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.vacancy.office",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Vacancy Office",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

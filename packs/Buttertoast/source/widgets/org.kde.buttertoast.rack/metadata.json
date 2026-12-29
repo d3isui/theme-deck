@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{ "Name": "Toast Rack" }],
+    "Category": "System Information",
+    "Description": "Buttered toast gauges for processor, memory, graphics and video memory.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.buttertoast.rack",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Toast Rack",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Moorland Heath"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A windswept moor with a bent thorn tree and dry-stone cairns piled to each reading.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.moorland.heath",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Moorland Heath",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Radio"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A pocket radio on a typewritten note in the fog: a tuning needle for the processor, static that thickens with the load and readings tapped out on the note.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.static.radio",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Radio",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

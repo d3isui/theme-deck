@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{ "Name": "Tide Clock" }],
+    "Category": "System Information",
+    "Description": "Tonight's moon, the time, the hour after midnight, and the machine's load as slanted bars",
+    "Icon": "weather-clear-night",
+    "Id": "org.kde.undertow.tideclock",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Tide Clock",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

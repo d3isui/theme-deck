@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Stars"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A night sky over a northern ridge: a compass line over the time, four constellations whose stars brighten with your readings, and stamina, health and magic bars.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.barrow.stars",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Stars",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Dunes"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A desert at golden hour: a mountain with a beam of light, a robed figure whose scarf is as long as memory is free, and four glowing glyphs for your readings.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.pilgrim.dunes",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Dunes",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

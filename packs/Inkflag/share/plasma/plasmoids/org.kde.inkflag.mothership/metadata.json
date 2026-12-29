@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Inkflag Mothership"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A striped sky, a chrome mothership and four subwoofers thumping with each reading.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.inkflag.mothership",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Inkflag Mothership",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

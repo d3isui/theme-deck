@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{ "Name": "Bayside" }],
+    "Category": "System Information",
+    "Description": "Time, date and three rings: processor, memory and disk",
+    "Icon": "utilities-system-monitor",
+    "Id": "org.kde.bayside.rings",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Rings",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

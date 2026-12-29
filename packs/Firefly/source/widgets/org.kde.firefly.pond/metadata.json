@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Firefly Pond"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "Fireflies over a pond at night and a tin of fruit drops lettered with each reading.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.firefly.pond",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Firefly Pond",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

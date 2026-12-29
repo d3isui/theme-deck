@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Cart"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A grey cartridge: the clock on its label and four colour stripes as long as processor, memory, graphics load and video memory.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.quartet.cart",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Cart",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

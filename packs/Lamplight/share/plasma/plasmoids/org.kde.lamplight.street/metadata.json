@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{ "Name": "Night Street" }],
+    "Category": "System Information",
+    "Description": "A streetlamp burning in the fog outside a dark house: the lamp brightens with the processor and each window lights with a reading",
+    "Icon": "weather-fog",
+    "Id": "org.kde.lamplight.street",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Night Street",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

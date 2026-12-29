@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Honeypot Footbridge"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "Sticks drifting under a footbridge and honey pots filled to each reading.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.honeypot.footbridge",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Honeypot Footbridge",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

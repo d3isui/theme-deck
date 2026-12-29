@@ -1,0 +1,16 @@
+{
+  "KPackageStructure": "Plasma/LookAndFeel",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Graphite Chalk"
+      }
+    ],
+    "Description": "Monochrome hairline tiles.",
+    "Id": "org.kde.graphite.chalk.desktop",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Graphite Chalk",
+    "Version": "1.0"
+  },
+  "X-Plasma-APIVersion": "2"
+}

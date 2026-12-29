@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Soap"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A bar of pink soap with the time carved in it under a flickering tube, surrounded by catalogue labels for your readings.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.soapbar.soap",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Soap",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

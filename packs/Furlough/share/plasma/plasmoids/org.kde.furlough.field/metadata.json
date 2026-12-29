@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Furlough Field"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A field desk: a route map, a compass, a typed card and canvas-strapped gauges.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.furlough.field",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Furlough Field",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

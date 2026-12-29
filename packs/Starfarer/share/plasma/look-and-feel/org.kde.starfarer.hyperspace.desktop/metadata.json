@@ -1,0 +1,16 @@
+{
+  "KPackageStructure": "Plasma/LookAndFeel",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Starfarer Hyperspace"
+      }
+    ],
+    "Description": "An old-republic space opera: freighter consoles, holo star charts and a desert world under two suns.",
+    "Id": "org.kde.starfarer.hyperspace.desktop",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Starfarer Hyperspace",
+    "Version": "1.0"
+  },
+  "X-Plasma-APIVersion": "2"
+}

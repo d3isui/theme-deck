@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{ "Name": "Dash" }],
+    "Category": "System Information",
+    "Description": "A buggy's dashboard: processor on the speedo, free memory in the tank, uptime on the odometer",
+    "Icon": "speedometer",
+    "Id": "org.kde.joyride.dash",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Dash",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

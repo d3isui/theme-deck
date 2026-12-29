@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{ "Name": "Versus" }],
+    "Category": "System Information",
+    "Description": "A crossover fighter HUD: processor and memory lifebars with graphics partner bars, the clock under a big X, LEVEL hexagons.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.tagteam.versus",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Versus",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Console"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A command console: crystal, gas and supply counters, a minimap where creep spreads with the processor, a static portrait and command keys per core.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.swarm.console",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Console",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

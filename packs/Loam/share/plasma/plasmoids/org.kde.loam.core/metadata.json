@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Core Sample"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A soil surveyor's field notes: a soil core whose horizons note processor, memory, graphics load and video memory, and a sprout that grows with the uptime.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.loam.core",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Core Sample",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

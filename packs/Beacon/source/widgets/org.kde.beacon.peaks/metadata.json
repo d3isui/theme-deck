@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Peaks"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A mountain range at dusk with a tiered white city and eight signal fires that light one by one with the processor.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.beacon.peaks",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Peaks",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

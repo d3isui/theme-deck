@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [{ "Name": "Moonwatch" }],
+    "Category": "System Information",
+    "Description": "A winged beast crossing an acid moon: its wings beat with the processor, the moon glows with the graphics card",
+    "Icon": "weather-clear-night",
+    "Id": "org.kde.wyvern.moonwatch",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Moonwatch",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

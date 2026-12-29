@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Brassband Bandstand"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A painted bass drum with the time and a flower bed growing to each reading.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.brassband.bandstand",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Brassband Bandstand",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

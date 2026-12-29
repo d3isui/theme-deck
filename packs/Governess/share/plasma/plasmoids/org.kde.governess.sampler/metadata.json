@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Governess Sampler"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "A cross-stitch sampler with the time stitched large and a row for each meter.",
+    "Icon": "view-statistics",
+    "Id": "org.kde.governess.sampler",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Governess Sampler",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}
